@@ -33,6 +33,7 @@ IMG_CANVAS_GLASSES = "assets/gallery/canvas-portrait-glasses.jpg"  # New: unfram
 IMG_TREM_PAIR = "assets/gallery/canvas-portrait-trem-pair.jpg"  # New: framed painted portraits, pair on display -> gallery tile
 IMG_TREM_SUIT = "assets/gallery/canvas-portrait-trem-suit.jpg"  # New: framed painted portrait, suit and striped tie -> gallery tile
 IMG_TREM_FLORAL = "assets/gallery/canvas-portrait-trem-floral.jpg"  # New: framed painted portrait, floral top -> gallery tile
+IMG_MIAMI_FRAMED = "assets/gallery/miami-couple-framed-wall.jpg"  # New: framed Miami waterfront couple portrait hanging on the wall -> gallery tile
 
 import pathlib, urllib.parse
 
@@ -350,6 +351,7 @@ footer .powered b{color:var(--accent)}
       <div class="tile tile-photo"><img src="%%IMG_PENS_TREM%%" alt="Laser-engraved bamboo pens" loading="lazy"></div>
       <div class="tile tile-photo"><img src="%%IMG_TUMBLER_SUMMER%%" alt="Custom UV-printed tumbler — Summer Vibes" loading="lazy"></div>
       <div class="tile tile-photo"><img src="%%IMG_E1_PRINTING%%" alt="Tumbler being UV printed on the eufyMake E1" loading="lazy"></div>
+      <div class="tile tile-photo"><img src="%%IMG_MIAMI_FRAMED%%" alt="Custom framed portrait print — couple at the Miami waterfront, framed and hanging on the wall" loading="lazy"></div>
     </div>
   </div>
 </section>
@@ -811,6 +813,7 @@ out = (HTML
        .replace("%%IMG_TREM_PAIR%%", IMG_TREM_PAIR)
        .replace("%%IMG_TREM_SUIT%%", IMG_TREM_SUIT)
        .replace("%%IMG_TREM_FLORAL%%", IMG_TREM_FLORAL)
+       .replace("%%IMG_MIAMI_FRAMED%%", IMG_MIAMI_FRAMED)
        .replace("%%WHATSAPP_NUMBER%%", WHATSAPP_NUMBER)
        .replace("%%WA_PENDANT%%", orders["pendant"])
        .replace("%%WA_TUMBLER%%", orders["tumbler"])
