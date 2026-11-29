@@ -137,6 +137,18 @@ nav{position:sticky;top:0;z-index:50;background:rgba(12,12,14,.92);backdrop-filt
 .row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 @media(max-width:520px){.row2{grid-template-columns:1fr}}
 .hint{font-size:.82rem;color:var(--muted);margin-top:14px;text-align:center}
+.file-pick{display:block;text-align:center;background:#0e0e10;border:1px dashed var(--accent);border-radius:12px;color:var(--accent-soft);padding:13px 14px;font-size:1rem;font-weight:600;cursor:pointer}
+.file-pick:hover{border-color:var(--accent-soft);background:rgba(168,85,247,.06)}
+.file-list{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.file-list:empty{display:none}
+.file-item{position:relative;display:flex}
+.file-thumb{display:block;width:64px;height:64px;object-fit:cover;border-radius:10px;border:1px solid var(--line);background:#0e0e10}
+.file-chip{display:flex;align-items:center;gap:6px;max-width:220px;background:#0e0e10;border:1px solid var(--line);border-radius:10px;padding:8px 10px;font-size:.8rem;color:var(--text);overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.file-remove{position:absolute;top:-7px;right:-7px;width:20px;height:20px;border-radius:50%;border:1px solid var(--line);background:#1a1a1d;color:var(--text);font-size:.8rem;line-height:1;cursor:pointer;padding:0}
+.file-chip .file-remove{position:static;flex:none}
+.file-note{font-size:.82rem;color:var(--muted);margin:8px 0 0}
+.file-error{color:#f0a35e}
+#q-file-reminder{display:none;color:var(--accent-soft);font-weight:600}
 /* bulk */
 .bulk-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;margin-bottom:32px}
 .bulk-card{background:rgba(168,85,247,.05);border:1px solid var(--line);border-radius:18px;padding:24px}
@@ -304,7 +316,17 @@ footer .powered b{color:var(--accent)}
         <label for="q-design">Describe your design</label>
         <textarea id="q-design" placeholder="e.g. My real-estate logo in navy and purple, QR linking to my listings page…"></textarea>
       </div>
+      <div class="field">
+        <label>Your design files</label>
+        <label class="file-pick" for="q-files">Choose design files</label>
+        <input id="q-files" type="file" accept="image/*,.pdf,.svg" multiple hidden>
+        <div class="file-list" id="q-file-list"></div>
+        <p class="file-note file-error" id="q-file-msg" hidden></p>
+        <p class="file-note">WhatsApp can't take the files straight from the website, so after WhatsApp opens, attach your design files in the chat before you hit send.</p>
+        <p class="file-note">Your files stay on your device until you attach them in WhatsApp.</p>
+      </div>
       <a class="btn btn-accent" id="q-send" href="#" style="display:block;text-align:center">Send Order via WhatsApp</a>
+      <p class="hint" id="q-file-reminder">WhatsApp is open, attach your design files in the chat before you hit send.</p>
       <p class="hint">No account, no checkout — your order opens right in WhatsApp.</p>
     </div>
   </div>
@@ -369,18 +391,83 @@ footer .powered b{color:var(--accent)}
 
 <script>
 const WA_NUMBER = "%%WHATSAPP_NUMBER%%";
+const MAX_FILES = 5;
+const MAX_FILE_MB = 10;
+const pickedFiles = [];
+const qFilesInput = document.getElementById("q-files");
+const qFileList = document.getElementById("q-file-list");
+const qFileMsg = document.getElementById("q-file-msg");
+function qFileNote(text) {
+  if (text) { qFileMsg.textContent = text; qFileMsg.hidden = false; }
+  else { qFileMsg.textContent = ""; qFileMsg.hidden = true; }
+}
+function renderPickedFiles() {
+  qFileList.innerHTML = "";
+  pickedFiles.forEach(function (file, idx) {
+    const item = document.createElement("div");
+    item.className = "file-item";
+    const remove = document.createElement("button");
+    remove.type = "button";
+    remove.className = "file-remove";
+    remove.textContent = "×";
+    remove.setAttribute("aria-label", "Remove " + file.name);
+    remove.addEventListener("click", function () {
+      pickedFiles.splice(idx, 1);
+      renderPickedFiles();
+    });
+    if (file.type.indexOf("image/") === 0) {
+      const img = document.createElement("img");
+      img.className = "file-thumb";
+      img.alt = file.name;
+      const reader = new FileReader();
+      reader.onload = function (e) { img.src = e.target.result; };
+      reader.readAsDataURL(file);
+      item.appendChild(img);
+      item.appendChild(remove);
+    } else {
+      const chip = document.createElement("div");
+      chip.className = "file-chip";
+      chip.textContent = file.name;
+      chip.appendChild(remove);
+      item.appendChild(chip);
+    }
+    qFileList.appendChild(item);
+  });
+}
+qFilesInput.addEventListener("change", function () {
+  const notes = [];
+  let tooMany = false;
+  Array.prototype.forEach.call(qFilesInput.files, function (file) {
+    if (pickedFiles.length >= MAX_FILES) { tooMany = true; return; }
+    if (file.size > MAX_FILE_MB * 1024 * 1024) {
+      notes.push(file.name + " is over 10 MB, it was skipped.");
+      return;
+    }
+    pickedFiles.push(file);
+  });
+  if (tooMany) { notes.unshift("Only 5 files at a time, the first 5 were kept."); }
+  qFileNote(notes.join(" "));
+  renderPickedFiles();
+  qFilesInput.value = "";
+});
 document.getElementById("q-send").addEventListener("click", function (e) {
   e.preventDefault();
   const name = document.getElementById("q-name").value.trim();
   const product = document.getElementById("q-product").value;
   const qty = document.getElementById("q-qty").value || "1";
   const design = document.getElementById("q-design").value.trim() || "(no description yet)";
-  const msg = "Hi JakinsCraft! I'd like a quote/place an order:\n"
-    + "• Name: " + (name || "(not given)") + "\n"
-    + "• Product: " + product + "\n"
-    + "• Quantity: " + qty + "\n"
+  let msg = "Hi JakinsCraft! I'd like a quote/place an order:\\n"
+    + "• Name: " + (name || "(not given)") + "\\n"
+    + "• Product: " + product + "\\n"
+    + "• Quantity: " + qty + "\\n"
     + "• Design: " + design;
+  if (pickedFiles.length) {
+    msg += "\\n• Design files: " + pickedFiles.map(function (f) { return f.name; }).join(", ");
+  }
   window.open("https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(msg), "_blank");
+  if (pickedFiles.length) {
+    document.getElementById("q-file-reminder").style.display = "block";
+  }
 });
 document.getElementById("q-send").addEventListener("auxclick", function (e) { e.preventDefault(); });
 </script>
