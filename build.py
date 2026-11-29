@@ -56,6 +56,7 @@ orders = {
     "babyblocks": wa("Hi JakinsCraft! I'm interested in a baby photo block. Here's what I need:"),
     "giftcard": wa("Hi JakinsCraft! I'm interested in a gift card holder box. Here's what I need:"),
     "nails": wa("Hi JakinsCraft! I'm interested in Christmas press-on nails. Here's what I need:"),
+    "wine": wa("Hi JakinsCraft! I'm interested in a Christmas wine bottle holder. Here's what I need:"),
     "bulk": wa("Hi JakinsCraft! I'm interested in a bulk / corporate order. Let's talk."),
     "quote": None,  # built live in JS
 }
@@ -176,7 +177,7 @@ footer .powered b{color:var(--accent)}
   <div class="nav-in">
     <a class="brand" href="#top"><img src="%%LOGO_PATH%%" alt="JakinsCraft logo"><span>Jakins<em>Craft</em></span></a>
     <div class="nav-links">
-      <a href="#products">Products</a><a href="#laser-work">Laser Work</a><a href="#crystal-3d">3D Crystal &amp; Relief</a><a href="#zodiac">Zodiac Birthday Gifts</a><a href="#music-frames">Music Frames</a><a href="#word-tiles">Word Tiles</a><a href="#baby-blocks">Baby Photo Blocks</a><a href="#gift-card">Gift Card Boxes</a><a href="#christmas-nails">Christmas Nails</a><a href="#quote">Get a Quote</a><a href="#bulk">Bulk Orders</a><a href="#gallery">Gallery</a>
+      <a href="#products">Products</a><a href="#laser-work">Laser Work</a><a href="#crystal-3d">3D Crystal &amp; Relief</a><a href="#zodiac">Zodiac Birthday Gifts</a><a href="#music-frames">Music Frames</a><a href="#word-tiles">Word Tiles</a><a href="#baby-blocks">Baby Photo Blocks</a><a href="#gift-card">Gift Card Boxes</a><a href="#christmas-nails">Christmas Nails</a><a href="#christmas-wine-holders">Wine Bottle Holders</a><a href="#quote">Get a Quote</a><a href="#bulk">Bulk Orders</a><a href="#gallery">Gallery</a>
     </div>
   </div>
 </nav>
@@ -267,6 +268,8 @@ footer .powered b{color:var(--accent)}
 %%GIFT_CARD%%
 
 %%NAILS%%
+
+%%WINE_HOLDERS%%
 
 <section id="quote">
   <div class="wrap">
@@ -783,6 +786,36 @@ NAILS_HTML = """
   </div>
 </section>
 """
+# --- Christmas Wine Bottle Holders section ---
+# Laser-cut wooden single-bottle wine carriers in four festive designs:
+# reindeer, Santa, snowman, elf. Reindeer and elf are solo shots;
+# Santa and snowman are crops of the group shot. Prices are CAD
+# starting prices from a Nov 29, 2026 market survey (Etsy Canada +
+# Etsy physical single-bottle Christmas character holders CA$21-48,
+# cluster CA$30-40, midpoint about $34): set at the market midpoint.
+# Final quote depends on size/design.
+WINE_HOLDERS = [
+    ("assets/christmas-wine-holders/wine-holder-reindeer.jpg", "Christmas wine bottle holder, reindeer", "Laser-cut wood", "From $35"),
+    ("assets/christmas-wine-holders/wine-holder-santa.jpg", "Christmas wine bottle holder, Santa", "Laser-cut wood", "From $35"),
+    ("assets/christmas-wine-holders/wine-holder-snowman.jpg", "Christmas wine bottle holder, snowman", "Laser-cut wood", "From $35"),
+    ("assets/christmas-wine-holders/wine-holder-elf.jpg", "Christmas wine bottle holder, elf", "Laser-cut wood", "From $35"),
+]
+
+WINE_HTML = """
+<section id="christmas-wine-holders">
+  <div class="wrap">
+    <div class="eyebrow">Christmas Wine Bottle Holders</div>
+    <h2 class="sec">Dress up a bottle for Christmas</h2>
+    <p class="sub">Laser-cut wooden wine bottle holders in four festive designs, reindeer, Santa, snowman and elf. Each one holds a standard wine bottle and turns the bottle into a gift on its own. Prices are starting prices in Canadian dollars, the final quote depends on size and design.</p>
+    <h3 class="work-group">Christmas wine bottle holders</h3>
+    <p class="work-note">Laser-cut wood, holds one standard wine bottle. Pick your character.</p>
+    <div class="work-grid">
+      """ + _work_tiles(WINE_HOLDERS) + """
+    </div>
+    <div class="center" style="margin-top:28px"><a class="btn btn-accent" href="%%WA_WINE%%">Ask About a Wine Bottle Holder on WhatsApp</a></div>
+  </div>
+</section>
+"""
 out = (HTML
        .replace("%%LOGO_PATH%%", LOGO_PATH)
        .replace("%%IMG_E1%%", IMG_E1)
@@ -828,6 +861,7 @@ out = (HTML
        .replace("%%BABY_BLOCKS%%", BABY_BLOCKS_HTML)
        .replace("%%GIFT_CARD%%", GIFT_CARD_HTML)
        .replace("%%NAILS%%", NAILS_HTML)
+       .replace("%%WINE_HOLDERS%%", WINE_HTML)
        .replace("%%WA_LASER%%", orders["laser"])
        .replace("%%WA_CRYSTAL%%", orders["crystal"])
        .replace("%%WA_ZODIAC%%", orders["zodiac"])
@@ -836,6 +870,7 @@ out = (HTML
        .replace("%%WA_BABYBLOCKS%%", orders["babyblocks"])
        .replace("%%WA_GIFTCARD%%", orders["giftcard"])
        .replace("%%WA_NAILS%%", orders["nails"])
+       .replace("%%WA_WINE%%", orders["wine"])
        .replace("%%WA_BULK%%", orders["bulk"]))
 
 OUT.write_text(out, encoding="utf-8")
