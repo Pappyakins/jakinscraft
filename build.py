@@ -34,7 +34,6 @@ IMG_TREM_PAIR = "assets/gallery/canvas-portrait-trem-pair.jpg"  # New: framed pa
 IMG_TREM_SUIT = "assets/gallery/canvas-portrait-trem-suit.jpg"  # New: framed painted portrait, suit and striped tie -> gallery tile
 IMG_TREM_FLORAL = "assets/gallery/canvas-portrait-trem-floral.jpg"  # New: framed painted portrait, floral top -> gallery tile
 IMG_GTA6_FRAMED = "assets/gallery/gta6-couple-framed-wall.jpg"  # New: framed GTA 6 style couple portrait hanging on the wall -> gallery tile
-IMG_EMBROIDERY_FAMILY = "assets/gallery/embroidery-akindipe-family-2026.jpg"  # New: embroidery-style family name print, Akindipe Family 2026 -> gallery tile
 
 import pathlib, urllib.parse
 
@@ -378,7 +377,6 @@ footer .powered b{color:var(--accent)}
       <div class="tile tile-photo"><img src="%%IMG_TUMBLER_SUMMER%%" alt="Custom UV-printed tumbler — Summer Vibes" loading="lazy"></div>
       <div class="tile tile-photo"><img src="%%IMG_E1_PRINTING%%" alt="Tumbler being UV printed on the eufyMake E1" loading="lazy"></div>
       <div class="tile tile-photo"><img src="%%IMG_GTA6_FRAMED%%" alt="Custom framed portrait print — couple portrait in GTA 6 style, framed and hanging on the wall" loading="lazy"></div>
-      <div class="tile tile-photo"><img src="%%IMG_EMBROIDERY_FAMILY%%" alt="Custom embroidery-style family name print — Akindipe Family 2026, poinsettia and bells" loading="lazy"></div>
     </div>
   </div>
 </section>
@@ -936,7 +934,6 @@ out = (HTML
        .replace("%%IMG_TREM_SUIT%%", IMG_TREM_SUIT)
        .replace("%%IMG_TREM_FLORAL%%", IMG_TREM_FLORAL)
        .replace("%%IMG_GTA6_FRAMED%%", IMG_GTA6_FRAMED)
-       .replace("%%IMG_EMBROIDERY_FAMILY%%", IMG_EMBROIDERY_FAMILY)
        .replace("%%WHATSAPP_NUMBER%%", WHATSAPP_NUMBER)
        .replace("%%WA_PENDANT%%", orders["pendant"])
        .replace("%%WA_TUMBLER%%", orders["tumbler"])
