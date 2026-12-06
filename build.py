@@ -5,6 +5,7 @@ Swap these two values and re-run to update the whole site:
 """
 WHATSAPP_NUMBER = "14378552210"   # Pappy's real WhatsApp number (digits only, with country code)
 LOGO_PATH = "assets/logo.png?v=4"     # drop the real logo file here later; no code changes needed
+LOGO_FULL_PATH = "assets/logo-full.png?v=1"  # full lockup (mark + wordmark + tagline) for the hero
 IMG_E1 = "assets/machine-e1.jpg"    # eufyMake E1 UV printer -> UV printing / tumbler card
 IMG_P1S = "assets/machine-p1s.jpg"  # Bambu Lab P1S -> Custom 3D Printing card
 IMG_LASER = "assets/samples/wood-dollhouse.jpg"    # Wooden dollhouse -> Laser Engraving card
@@ -103,7 +104,7 @@ nav{position:sticky;top:0;z-index:50;background:rgba(246,241,231,.94);backdrop-f
 /* hero */
 .hero{position:relative;text-align:center;padding:96px 0 80px;overflow:hidden}
 .hero::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 70% 55% at 50% 30%,rgba(168,85,247,.14),transparent 70%);pointer-events:none}
-.hero img.logo{width:120px;height:120px;border-radius:28px;box-shadow:0 12px 40px rgba(168,85,247,.25);margin-bottom:24px;position:relative}
+.hero img.logo-full{width:min(430px,82vw);height:auto;margin-bottom:10px;position:relative}
 .hero h1{font-size:clamp(2.6rem,9vw,4.5rem);line-height:1.05;letter-spacing:.01em;position:relative}
 .hero h1 em{color:var(--accent);font-style:normal}
 .tag{color:var(--muted);font-size:clamp(1rem,3.5vw,1.2rem);max-width:600px;margin:18px auto 32px;position:relative}
@@ -197,8 +198,8 @@ footer .powered b{color:var(--accent)}
 
 <header class="hero" id="top">
   <div class="wrap">
-    <img class="logo" src="%%LOGO_PATH%%" alt="JakinsCraft logo">
-    <h1>Jakins<em>Craft</em></h1>
+    <img class="logo-full" src="%%LOGO_FULL_PATH%%" alt="JakinsCraft logo">
+    <h1 style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap">JakinsCraft</h1>
     <p class="tag">Custom UV-printed gear from Toronto — NFC &amp; QR business pendants, printed tumblers and keychains, made to carry your brand everywhere.</p>
     <div class="cta-row">
       <a class="btn btn-accent" href="#products">Shop Products</a>
@@ -907,6 +908,7 @@ WINE_HTML = """
 """
 out = (HTML
        .replace("%%LOGO_PATH%%", LOGO_PATH)
+       .replace("%%LOGO_FULL_PATH%%", LOGO_FULL_PATH)
        .replace("%%IMG_E1%%", IMG_E1)
        .replace("%%IMG_P1S%%", IMG_P1S)
        .replace("%%IMG_LASER%%", IMG_LASER)
