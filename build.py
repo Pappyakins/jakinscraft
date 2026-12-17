@@ -36,6 +36,8 @@ IMG_TREM_SUIT = "assets/gallery/canvas-portrait-trem-suit.jpg"  # New: framed pa
 IMG_TREM_FLORAL = "assets/gallery/canvas-portrait-trem-floral.jpg"  # New: framed painted portrait, floral top -> gallery tile
 IMG_GTA6_FRAMED = "assets/gallery/gta6-couple-framed-wall.jpg"  # New: framed GTA 6 style couple portrait hanging on the wall -> gallery tile
 IMG_GALLERY_WALL = "assets/gallery/gallery-wall-family-frames.jpg"  # New: family gallery wall, ten framed 4x6 prints in a collage frame -> gallery tile
+IMG_NFC_QR_KEYCHAIN = "assets/fb/nfc-qr-keychain-red.jpg"  # Red NFC and QR keychain, logo front, QR back -> product card
+IMG_TEACHER_TUMBLER = "assets/gallery/teacher-tumbler-wrap.jpg"  # Teacher tumbler full wrap -> product card
 
 import pathlib, urllib.parse
 
@@ -49,6 +51,8 @@ orders = {
     "plate_card": wa("Hi JakinsCraft! I'd like to order an Ontario Licence Plate NFC Card. ($20)"),
     "tumbler": wa("Hi JakinsCraft! I'd like to order custom UV printing."),
     "keychain": wa("Hi JakinsCraft! I'd like to order a custom QR keychain."),
+    "nfc_qr_keychain": wa("Hi JakinsCraft! I'd like to order a Custom NFC and QR Keychain. (From $15)"),
+    "teacher_tumbler": wa("Hi JakinsCraft! I'd like to order a Custom Teacher Tumbler Wrap. (From $25)"),
     "3dprint": wa("Hi JakinsCraft! I'm interested in custom 3D printing. Here's what I need:"),
     "laser": wa("Hi JakinsCraft! I'm interested in laser engraving. Here's what I need:"),
     "crystal": wa("Hi JakinsCraft! I'm interested in a 3D crystal or relief keepsake. Here's what I need:"),
@@ -264,6 +268,20 @@ footer .powered b{color:var(--accent)}
         <div class="price">Custom quote<small>Tell us your design &amp; quantity</small></div>
         <a class="btn-wa" href="%%WA_LASER%%">Order on WhatsApp</a>
       </div>
+      <div class="card">
+        <img class="machine-photo" src="%%IMG_NFC_QR_KEYCHAIN%%" alt="Custom NFC and QR keychain, logo under clear acrylic, QR engraved on the back" loading="lazy">
+        <h3>Custom NFC &amp; QR <em>Keychain</em></h3>
+        <p>NFC and QR keychains for your business. Tap it, scan it, both take your customer straight to you. Your logo under clear acrylic on the front, your QR code engraved on the back. Custom made in Toronto.</p>
+        <div class="price">From $15<small>Your logo and link included</small></div>
+        <a class="btn-wa" href="%%WA_NFC_QR_KEYCHAIN%%">Order on WhatsApp</a>
+      </div>
+      <div class="card">
+        <img class="machine-photo" src="%%IMG_TEACHER_TUMBLER%%" alt="Custom teacher tumbler full wrap with name in script" loading="lazy">
+        <h3>Custom Teacher <em>Tumbler Wrap</em></h3>
+        <p>Apples, sunflowers, pencils and rulers, a whole teacher story wrapped around one cup. Let us wrap that tumbler for you, your name, your colours, your story, custom made in Toronto.</p>
+        <div class="price">From $25<small>20oz skinny full wrap, any name</small></div>
+        <a class="btn-wa" href="%%WA_TEACHER_TUMBLER%%">Order on WhatsApp</a>
+      </div>
     </div>
   </div>
 </section>
@@ -304,6 +322,8 @@ footer .powered b{color:var(--accent)}
             <option>Ontario Plate NFC Card</option>
             <option>Custom UV Printing</option>
             <option>Custom QR Keychain</option>
+            <option>Custom NFC &amp; QR Keychain</option>
+            <option>Custom Teacher Tumbler Wrap</option>
             <option>Custom 3D Printing</option>
             <option>Laser Engraving</option>
             <option>Laser Cutting</option>
@@ -940,6 +960,10 @@ out = (HTML
        .replace("%%IMG_TREM_FLORAL%%", IMG_TREM_FLORAL)
        .replace("%%IMG_GTA6_FRAMED%%", IMG_GTA6_FRAMED)
        .replace("%%IMG_GALLERY_WALL%%", IMG_GALLERY_WALL)
+       .replace("%%IMG_NFC_QR_KEYCHAIN%%", IMG_NFC_QR_KEYCHAIN)
+       .replace("%%IMG_TEACHER_TUMBLER%%", IMG_TEACHER_TUMBLER)
+       .replace("%%WA_NFC_QR_KEYCHAIN%%", orders["nfc_qr_keychain"])
+       .replace("%%WA_TEACHER_TUMBLER%%", orders["teacher_tumbler"])
        .replace("%%WHATSAPP_NUMBER%%", WHATSAPP_NUMBER)
        .replace("%%WA_PENDANT%%", orders["pendant"])
        .replace("%%WA_TUMBLER%%", orders["tumbler"])
