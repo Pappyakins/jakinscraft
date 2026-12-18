@@ -38,6 +38,7 @@ IMG_GTA6_FRAMED = "assets/gallery/gta6-couple-framed-wall.jpg"  # New: framed GT
 IMG_GALLERY_WALL = "assets/gallery/gallery-wall-family-frames.jpg"  # New: family gallery wall, ten framed 4x6 prints in a collage frame -> gallery tile
 IMG_NFC_QR_KEYCHAIN = "assets/fb/nfc-qr-keychain-red.jpg"  # Red NFC and QR keychain, logo front, QR back -> product card
 IMG_TEACHER_TUMBLER = "assets/gallery/teacher-tumbler-wrap.jpg"  # Teacher tumbler full wrap -> product card
+IMG_TORONTO_TUMBLER = "assets/gallery/toronto-vintage-tumbler.jpg"  # Toronto vintage collage 40 oz tumbler -> product card
 
 import pathlib, urllib.parse
 
@@ -53,6 +54,7 @@ orders = {
     "keychain": wa("Hi JakinsCraft! I'd like to order a custom QR keychain."),
     "nfc_qr_keychain": wa("Hi JakinsCraft! I'd like to order a Custom NFC and QR Keychain. (From $15)"),
     "teacher_tumbler": wa("Hi JakinsCraft! I'd like to order a Custom Teacher Tumbler Wrap. (From $25)"),
+    "toronto_tumbler": wa("Hi JakinsCraft! I'd like to order a Custom Toronto Vintage Travel Tumbler. (From $35)"),
     "3dprint": wa("Hi JakinsCraft! I'm interested in custom 3D printing. Here's what I need:"),
     "laser": wa("Hi JakinsCraft! I'm interested in laser engraving. Here's what I need:"),
     "crystal": wa("Hi JakinsCraft! I'm interested in a 3D crystal or relief keepsake. Here's what I need:"),
@@ -282,6 +284,13 @@ footer .powered b{color:var(--accent)}
         <div class="price">From $25<small>20oz skinny full wrap, any name</small></div>
         <a class="btn-wa" href="%%WA_TEACHER_TUMBLER%%">Order on WhatsApp</a>
       </div>
+      <div class="card">
+        <img class="machine-photo" src="%%IMG_TORONTO_TUMBLER%%" alt="Custom Toronto vintage travel collage wrapped on a 40 oz tumbler" loading="lazy">
+        <h3>Custom Toronto Vintage <em>Travel Tumbler</em></h3>
+        <p>Toronto, wrapped around your tumbler. Vintage travel collage with the CN Tower, Rogers Centre, Toronto sign, Casa Loma, St. Lawrence Market, red TTC streetcar and the Islands ferry, printed full wrap. Want your name added, or another city? Let us wrap that tumbler for you.</p>
+        <div class="price">From $35<small>40 oz full wrap, top carry handle</small></div>
+        <a class="btn-wa" href="%%WA_TORONTO_TUMBLER%%">Order on WhatsApp</a>
+      </div>
     </div>
   </div>
 </section>
@@ -324,6 +333,7 @@ footer .powered b{color:var(--accent)}
             <option>Custom QR Keychain</option>
             <option>Custom NFC &amp; QR Keychain</option>
             <option>Custom Teacher Tumbler Wrap</option>
+            <option>Custom Toronto Vintage Travel Tumbler</option>
             <option>Custom 3D Printing</option>
             <option>Laser Engraving</option>
             <option>Laser Cutting</option>
@@ -962,8 +972,10 @@ out = (HTML
        .replace("%%IMG_GALLERY_WALL%%", IMG_GALLERY_WALL)
        .replace("%%IMG_NFC_QR_KEYCHAIN%%", IMG_NFC_QR_KEYCHAIN)
        .replace("%%IMG_TEACHER_TUMBLER%%", IMG_TEACHER_TUMBLER)
+       .replace("%%IMG_TORONTO_TUMBLER%%", IMG_TORONTO_TUMBLER)
        .replace("%%WA_NFC_QR_KEYCHAIN%%", orders["nfc_qr_keychain"])
        .replace("%%WA_TEACHER_TUMBLER%%", orders["teacher_tumbler"])
+       .replace("%%WA_TORONTO_TUMBLER%%", orders["toronto_tumbler"])
        .replace("%%WHATSAPP_NUMBER%%", WHATSAPP_NUMBER)
        .replace("%%WA_PENDANT%%", orders["pendant"])
        .replace("%%WA_TUMBLER%%", orders["tumbler"])
