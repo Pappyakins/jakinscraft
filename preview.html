@@ -1,0 +1,754 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script data-goatcounter="https://jakinscraft.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex,nofollow">
+<title>JakinsCraft — Laser Engraving, UV Printing, 3D Printing | Toronto</title>
+<meta name="description" content="JakinsCraft: custom NFC & QR business logo pendants, UV-printed 30oz tumblers, QR keychains, and laser engraving and cutting. Designed in Toronto.">
+<link rel="canonical" href="https://jakinscraft.ca/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="JakinsCraft">
+<meta property="og:title" content="JakinsCraft — Custom UV-Printed Gear | Toronto">
+<meta property="og:description" content="Custom NFC & QR pendants and keychains, UV-printed tumblers, and laser engraving. Designed in Toronto, made to order.">
+<meta property="og:url" content="https://jakinscraft.ca/">
+<meta property="og:image" content="https://jakinscraft.ca/assets/logo-full.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/logo.png?v=4">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fbf8f2;--panel:#fff;--panel2:#f4ecdd;--ink:#211631;--text:#2a2138;--muted:#6d6478;
+--accent:#7e22ce;--accent2:#9333ea;--gold:#c9a227;--line:rgba(126,34,206,.16);
+--shadow:0 24px 60px -24px rgba(58,22,96,.35);--r:22px}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:'Inter',system-ui,sans-serif;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3,.serif{font-family:'Fraunces',Georgia,serif;font-weight:600;letter-spacing:-.01em}
+a{color:inherit}
+img{max-width:100%}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+section{padding:96px 0}
+section[id],.card[id]{scroll-margin-top:96px}
+section:nth-of-type(even){background:linear-gradient(180deg,#fff,#fbf8f2)}
+.eyebrow{color:var(--accent);text-transform:uppercase;letter-spacing:.28em;font-size:.72rem;font-weight:800;margin-bottom:14px;display:flex;align-items:center;gap:12px}
+.eyebrow::before{content:"";width:34px;height:2px;background:var(--gold)}
+h2.sec{font-size:clamp(2rem,4.6vw,3.1rem);line-height:1.08;margin-bottom:14px;color:var(--ink)}
+.sub{color:var(--muted);max-width:660px;margin-bottom:40px;font-size:1.05rem}
+.accent-rule{display:none!important}
+/* nav */
+nav{position:sticky;top:0;z-index:60;background:rgba(251,248,242,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:12px 24px;max-width:1180px;margin:0 auto}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;font-weight:700;flex:none}
+.brand img{width:42px;height:42px;border-radius:12px;box-shadow:0 6px 18px rgba(126,34,206,.25)}
+.brand span{font-family:'Fraunces',serif;font-size:1.35rem}
+.brand span em{color:var(--accent);font-style:normal}
+.nav-links{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;padding:4px 2px}
+.nav-links::-webkit-scrollbar{display:none}
+.nav-links a{text-decoration:none;color:var(--muted);white-space:nowrap;padding:8px 13px;border-radius:999px;font-size:.88rem;font-weight:600;transition:.2s}
+.nav-links a:hover{color:#fff;background:var(--accent)}
+.nav-cta{flex:none;background:var(--ink);color:#fff!important}
+.nav-cta:hover{background:var(--accent)}
+/* hero */
+.hero{position:relative;padding:84px 0 0;overflow:hidden;background:
+ radial-gradient(900px 480px at 85% -10%,rgba(147,51,234,.20),transparent 60%),
+ radial-gradient(700px 420px at -10% 30%,rgba(201,162,39,.16),transparent 60%),var(--bg)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.hero .kicker{display:inline-flex;gap:8px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 15px;font-size:.8rem;font-weight:700;color:var(--accent);box-shadow:0 8px 24px rgba(58,22,96,.08)}
+.hero h1{font-size:clamp(2.9rem,6.4vw,4.9rem);line-height:1.02;color:var(--ink);margin:22px 0 20px}
+.hero h1 em{font-style:italic;color:var(--accent)}
+.hero h1 .gold{color:var(--gold)}
+.tag{color:var(--muted);font-size:1.14rem;max-width:540px;margin-bottom:34px}
+.cta-row{display:flex;gap:14px;flex-wrap:wrap}
+.btn{display:inline-block;padding:16px 32px;border-radius:999px;font-weight:700;text-decoration:none;font-size:1rem;transition:.22s;border:1px solid transparent}
+.btn:hover{transform:translateY(-2px)}
+.btn-accent{background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;box-shadow:0 16px 36px -12px rgba(126,34,206,.65)}
+.btn-ghost{border-color:rgba(33,22,49,.22);color:var(--ink);background:rgba(255,255,255,.6)}
+.btn-ghost:hover{border-color:var(--accent);color:var(--accent)}
+.badges{display:flex;gap:9px;flex-wrap:wrap;margin-top:34px}
+.badge{font-size:.8rem;font-weight:600;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:7px 14px;background:rgba(255,255,255,.75)}
+.hero-art{position:relative;min-height:520px}
+.hero-art img{position:absolute;object-fit:cover;border-radius:26px;box-shadow:var(--shadow);border:6px solid #fff}
+.hero-art .a1{width:62%;height:74%;right:0;top:0;z-index:2}
+.hero-art .a2{width:48%;height:52%;left:0;bottom:6%;z-index:3}
+.hero-art .a3{width:40%;height:38%;right:6%;bottom:0;z-index:4}
+.hero-logo{position:absolute;left:2%;top:2%;width:170px;z-index:5;background:rgba(255,255,255,.92);border-radius:20px;padding:12px;box-shadow:var(--shadow)}
+.hero-logo img{position:static;width:100%;height:auto;border:0;box-shadow:none;border-radius:0}
+.marquee{margin-top:76px;background:var(--ink);color:#f3ead9;overflow:hidden;padding:16px 0;transform:rotate(-.4deg) scale(1.02)}
+.marquee-track{display:flex;gap:48px;white-space:nowrap;font-family:'Fraunces',serif;font-size:1.05rem;letter-spacing:.06em;animation:scroll 30s linear infinite;width:max-content}
+.marquee b{color:var(--gold);font-weight:600}
+@keyframes scroll{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.marquee-track{animation:none}}
+/* how */
+.how{padding:84px 0 8px}
+.how-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.how-card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:30px;transition:.25s}
+.how-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.how-num{font-family:'Fraunces',serif;font-size:2.4rem;color:var(--gold);line-height:1}
+.how-card h3{font-size:1.3rem;margin:12px 0 8px;color:var(--ink)}
+.how-card p{color:var(--muted);font-size:.96rem}
+/* cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;transition:.28s cubic-bezier(.2,.7,.2,1)}
+.card:hover{transform:translateY(-7px);box-shadow:var(--shadow);border-color:rgba(126,34,206,.4)}
+.card .machine-photo{width:100%;height:230px;object-fit:cover;display:block;transition:transform .5s ease}
+.card:hover .machine-photo{transform:scale(1.04)}
+.card>*:not(img){margin-left:26px;margin-right:26px}
+.card h3{font-size:1.5rem;margin-top:22px;margin-bottom:9px;color:var(--ink)}
+.card h3 em{color:var(--accent);font-style:italic}
+.card p{color:var(--muted);font-size:.96rem;flex:1;margin-bottom:18px}
+.price{font-weight:800;color:var(--ink);font-size:1.12rem;margin-bottom:18px}
+.price small{display:block;color:var(--muted);font-weight:500;font-size:.85rem;margin-top:3px}
+.btn-wa{display:block;text-align:center;background:#177a44;color:#fff;padding:14px;border-radius:14px;font-weight:700;text-decoration:none;font-size:.96rem;margin-bottom:26px;transition:.2s}
+.btn-wa:hover{background:#0f6134;transform:translateY(-1px)}
+/* work tiles */
+.work-group{font-size:1.55rem;margin:48px 0 6px;color:var(--ink)}
+.work-note{color:var(--muted);margin-bottom:22px}
+.work-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(235px,1fr));gap:20px}
+.work-tile{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;transition:.25s}
+.work-tile:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.work-tile img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;transition:transform .5s}
+.work-tile:hover img{transform:scale(1.05)}
+.work-tile.wide{grid-column:1/-1}
+.work-tile.wide img{aspect-ratio:21/8}
+.work-cap{padding:15px 17px 17px}
+.work-cap b{display:block;font-size:.98rem;color:var(--ink);margin-bottom:2px}
+.work-cap span{color:var(--muted);font-size:.82rem}
+.work-price{color:var(--accent);font-weight:800;font-size:1.05rem;margin-top:7px}
+/* quote */
+#quote{background:radial-gradient(800px 420px at 50% 0,rgba(147,51,234,.22),transparent 65%),var(--ink)}
+#quote h2.sec,#quote .sub{color:#fff}
+#quote .sub{color:rgba(255,255,255,.72)}
+#quote .eyebrow{justify-content:center;color:var(--gold)}
+#quote .panel{background:#fff;border-radius:28px;padding:38px;max-width:680px;margin:0 auto;box-shadow:0 40px 90px -30px rgba(0,0,0,.6)}
+.field{margin-bottom:18px}
+.field label{display:block;font-size:.85rem;font-weight:700;color:var(--ink);margin-bottom:8px}
+.field input,.field select,.field textarea{width:100%;background:#fbf8f2;border:1px solid var(--line);border-radius:13px;color:var(--text);padding:14px 15px;font-size:1rem;font-family:inherit;transition:.2s}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 4px rgba(147,51,234,.15);background:#fff}
+.field textarea{min-height:110px;resize:vertical}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.hint{font-size:.85rem;color:var(--muted);margin-top:14px;text-align:center}
+.file-pick{display:block;text-align:center;background:#fbf8f2;border:1.5px dashed var(--accent);border-radius:13px;color:var(--accent);padding:15px;font-weight:700;cursor:pointer;transition:.2s}
+.file-pick:hover{background:rgba(147,51,234,.07)}
+.file-list{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.file-list:empty{display:none}
+.file-item{position:relative;display:flex}
+.file-thumb{width:64px;height:64px;object-fit:cover;border-radius:10px;border:1px solid var(--line)}
+.file-chip{display:flex;align-items:center;gap:6px;max-width:220px;background:#fbf8f2;border:1px solid var(--line);border-radius:10px;padding:8px 10px;font-size:.8rem;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.file-remove{position:absolute;top:-7px;right:-7px;width:20px;height:20px;border-radius:50%;border:1px solid var(--line);background:#fff;cursor:pointer;padding:0}
+.file-chip .file-remove{position:static;flex:none}
+.file-note{font-size:.83rem;color:var(--muted);margin:8px 0 0}
+.file-error{color:#c2570b}
+#q-file-reminder{display:none;color:var(--accent);font-weight:700}
+/* bulk + gallery */
+.bulk-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;margin-bottom:36px}
+.bulk-card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:30px;transition:.25s}
+.bulk-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.bulk-card h3{font-size:1.3rem;margin-bottom:9px;color:var(--ink)}
+.bulk-card p{color:var(--muted)}
+.center{text-align:center}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:16px}
+.tile{aspect-ratio:1;border-radius:18px;overflow:hidden;border:1px solid var(--line)}
+.tile img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .55s ease}
+.tile:hover img{transform:scale(1.07)}
+/* footer */
+footer{background:var(--ink);color:rgba(255,255,255,.72);padding:64px 0 44px;text-align:center}
+footer .fbrand{font-family:'Fraunces',serif;font-size:2rem;color:#fff;margin-bottom:8px}
+footer .fbrand em{color:var(--gold);font-style:italic}
+footer .powered{margin-top:14px;font-size:.88rem}
+footer .powered b{color:var(--gold)}
+.foot-links{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:24px 0 6px}
+.foot-links a{text-decoration:none;border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:8px 16px;font-size:.88rem;font-weight:600;transition:.2s}
+.foot-links a:hover{background:var(--accent);border-color:var(--accent);color:#fff}
+/* reveal */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr;gap:44px}.hero-art{min-height:420px}.how-grid{grid-template-columns:1fr}}
+@media(max-width:640px){section{padding:64px 0}.nav-links a{display:none}.nav-links a.nav-cta{display:inline-block;background:var(--accent)}
+ .hero{padding-top:52px}.hero-art{min-height:360px}.hero-logo{width:128px}
+ .row2{grid-template-columns:1fr}#quote .panel{padding:26px 20px}.work-tile.wide img{aspect-ratio:16/9}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-in">
+    <a class="brand" href="#top"><img src="assets/logo.png?v=4" alt="JakinsCraft logo"><span>Jakins<em>Craft</em></span></a>
+    <div class="nav-links">
+      <a href="#products">Products</a><a href="#laser-work">Laser Work</a><a href="#crystal-3d">3D Crystal &amp; Relief</a><a href="#zodiac">Zodiac Birthday Gifts</a><a href="#music-frames">Music Frames</a><a href="#word-tiles">Word Tiles</a><a href="#baby-blocks">Baby Photo Blocks</a><a href="#gift-card">Gift Card Boxes</a><a href="#christmas-nails">Christmas Nails</a><a href="#christmas-wine-holders">Wine Bottle Holders</a><a class="nav-cta" href="#quote">Get a Quote</a><a href="#bulk">Bulk Orders</a><a href="#gallery">Gallery</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="kicker">✦ Made to order in Toronto, Canada</span>
+      <h1>Your photo, logo or idea, <em>made into</em> something <span class="gold">unforgettable.</span></h1>
+      <p class="tag">Laser engraving, full-colour UV printing and 3D printing. Custom tumblers, crystal portraits, NFC and QR business pieces, gifts and branded gear, personalised with your photos, names and messages.</p>
+      <div class="cta-row">
+        <a class="btn btn-accent" href="#products">Shop Products</a>
+        <a class="btn btn-ghost" href="#quote">Get a Custom Quote</a>
+      </div>
+      <div class="badges">
+        <span class="badge">Toronto, Canada</span>
+        <span class="badge">Full-colour UV printing</span>
+        <span class="badge">NFC + QR smart products</span>
+        <span class="badge">Laser engraving &amp; cutting</span>
+      </div>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <div class="hero-logo"><img src="assets/logo-full.png?v=1" alt="JakinsCraft logo"></div>
+      <img class="a1" src="assets/gallery/toronto-vintage-tumbler.jpg" alt="">
+      <img class="a2" src="assets/crystal/crystal-portrait-relief.jpg" alt="">
+      <img class="a3" src="assets/fb/nfc-pendant.jpg" alt="">
+    </div>
+  </div>
+  <div class="marquee" aria-hidden="true"><div class="marquee-track">
+    <span>Laser Engraving</span><b>✦</b><span>UV Printing</span><b>✦</b><span>3D Printing</span><b>✦</b><span>Custom Tumblers</span><b>✦</b><span>Crystal Portraits</span><b>✦</b><span>NFC &amp; QR Business Pieces</span><b>✦</b><span>Personalised Gifts</span><b>✦</b>
+    <span>Laser Engraving</span><b>✦</b><span>UV Printing</span><b>✦</b><span>3D Printing</span><b>✦</b><span>Custom Tumblers</span><b>✦</b><span>Crystal Portraits</span><b>✦</b><span>NFC &amp; QR Business Pieces</span><b>✦</b><span>Personalised Gifts</span><b>✦</b>
+  </div></div>
+</header>
+
+<section class="how" id="how">
+  <div class="wrap">
+    <div class="eyebrow">How it works</div>
+    <h2 class="sec">From idea to in your hands</h2>
+    <p class="sub">No account, no checkout. Your order opens right in WhatsApp.</p>
+    <div class="how-grid">
+      <div class="how-card"><div class="how-num">01</div><h3>Pick your piece</h3><p>Browse the products below, or bring your own idea. Every price shown is a starting price in Canadian dollars.</p></div>
+      <div class="how-card"><div class="how-num">02</div><h3>Send your design</h3><p>Use the quote form to describe it and attach your photo, logo or artwork files, then send it to us on WhatsApp.</p></div>
+      <div class="how-card"><div class="how-num">03</div><h3>We make it to order</h3><p>Your piece is engraved, printed or built in Toronto, personalised with your photos, names and messages.</p></div>
+    </div>
+  </div>
+</section>
+
+
+<section id="products">
+  <div class="wrap">
+    <div class="eyebrow">Products</div>
+    <h2 class="sec">Made to order, made to last</h2>
+    <p class="sub">Every piece is printed in full colour with commercial UV printing. Send your logo, pick your product, done.</p>
+    <div class="accent-rule" style="margin:0 0 28px"></div>
+    <div class="cards">
+      <div class="card" id="nfc-pendant">
+        <img class="machine-photo" src="assets/fb/nfc-pendant.jpg" alt="Custom NFC business logo pendant" loading="lazy">
+        <h3>NFC &amp; QR <em>Business Pendant</em></h3>
+        <p>Your business logo on a sleek pendant with a built-in NFC chip and QR code. One tap or scan shares your digital business card — name, number, links, everything.</p>
+        <div class="price">1 / $20 &nbsp;·&nbsp; 2 / $35 &nbsp;·&nbsp; 5 / $75<small>Bulk pricing on request</small></div>
+        <a class="btn-wa" href="https://wa.me/14378552210?text=Hi%20JakinsCraft%21%20I%27d%20like%20to%20order%20a%20Custom%20NFC%20%26%20QR%20Code%20Business%20Logo%20Pendant.%20%281/%2420%2C%202/%2435%2C%205/%2475%29">Order on WhatsApp</a>
+      </div>
+      <div class="card" id="plate-card">
+        <img class="machine-photo" src="assets/fb/nfc-plate-card-ai.jpg" alt="Ontario licence plate NFC card" loading="lazy">
+        <h3>Ontario Plate <em>NFC Card</em></h3>
+        <p>Your insurance slip, one tap away. A custom Ontario plate card with an NFC tag sealed inside, tap it with any phone and your proof of insurance opens instantly, no app, no login.</p>
+        <div class="price">$20<small>Custom plate, programmed tag included</small></div>
+        <a class="btn-wa" href="https://wa.me/14378552210?text=Hi%20JakinsCraft%21%20I%27d%20like%20to%20order%20an%20Ontario%20Licence%20Plate%20NFC%20Card.%20%28%2420%29">Order on WhatsApp</a>
+      </div>
+      <div class="card" id="uv-printing">
+        <img class="machine-photo" src="assets/gallery/tumbler-summer-vibes.jpg" alt="Custom UV-printed tumbler" loading="lazy">
+        <h3>Custom <em>UV Printing</em></h3>
+        <p>Your design UV-printed in vivid full colour — 30oz tumblers, blanks, signage and more. Crisp, durable prints that keep your brand in hand all day.</p>
+        <div class="price">Custom quote<small>Tell us your design &amp; quantity</small></div>
+        <a class="btn-wa" href="https://wa.me/14378552210?text=Hi%20JakinsCraft%21%20I%27d%20like%20to%20order%20custom%20UV%20printing.">Order on WhatsApp</a>
+      </div>
+      <div class="card" id="qr-keychain">
+        <img class="machine-photo" src="assets/fb/nfc-keychain.jpg" alt="Custom NFC QR keychains" loading="lazy">
+        <h3>Custom QR <em>Keychain</em></h3>
+        <p>Your logo, your link, your QR — on a durable keychain people actually scan. Perfect for menus, Wi-Fi codes, socials, or your business page.</p>
+        <div class="price">Custom quote<small>Tell us your design &amp; quantity</small></div>
+        <a class="btn-wa" href="https://wa.me/14378552210?text=Hi%20JakinsCraft%21%20I%27d%20like%20to%20order%20a%20custom%20QR%20keychain.">Order on WhatsApp</a>
+      </div>
+      <div class="card" id="3d-printing">
+        <img class="machine-photo" src="assets/crystal/crystal-acrylic-edge-lit.jpg" alt="Custom made piece" loading="lazy">
+        <h3>Custom <em>3D Printing</em></h3>
+        <p>custom parts, prototypes, decor, replacement bits, and one-off creations. Send a file or just describe the idea and we'll make it real.</p>
+        <div class="price">Custom quote<small>Tell us your design &amp; quantity</small></div>
+        <a class="btn-wa" href="https://wa.me/14378552210?text=Hi%20JakinsCraft%21%20I%27m%20interested%20in%20custom%203D%20printing.%20Here%27s%20what%20I%20need%3A">Order on WhatsApp</a>
+      </div>
+      <div class="card" id="laser-engraving">
+        <img class="machine-photo" src="assets/samples/wood-dollhouse.jpg" alt="Wooden dollhouse" loading="lazy">
+        <h3>Laser <em>Engraving</em></h3>
+        <p>Precision laser engraving and cutting, crisp logos and text on wood, metal, acrylic, leather, glass, tumblers and more. Perfect for gifts, signage, and branded gear.</p>
+        <div class="price">Custom quote<small>Tell us your design &amp; quantity</small></div>
+        <a class="btn-wa" href="https://wa.me/14378552210?text=Hi%20JakinsCraft%21%20I%27m%20interested%20in%20laser%20engraving.%20Here%27s%20what%20I%20need%3A">Order on WhatsApp</a>
+      </div>
+      <div class="card" id="nfc-qr-keychain">
+        <img class="machine-photo" src="assets/fb/nfc-qr-keychain-red.jpg" alt="Custom NFC and QR keychain, logo under clear acrylic, QR engraved on the back" loading="lazy">
+        <h3>Custom NFC &amp; QR <em>Keychain</em></h3>
+        <p>NFC and QR keychains for your business. Tap it, scan it, both take your customer straight to you. Your logo under clear acrylic on the front, your QR code engraved on the back. Custom made in Toronto.</p>
+        <div class="price">From $15<small>Your logo and link included</small></div>
+        <a class="btn-wa" href="https://wa.me/14378552210?text=Hi%20JakinsCraft%21%20I%27d%20like%20to%20order%20a%20Custom%20NFC%20and%20QR%20Keychain.%20%28From%20%2415%29">Order on WhatsApp</a>
+      </div>
+      <div class="card" id="teacher-tumbler">
+        <img class="machine-photo" src="assets/gallery/teacher-tumbler-wrap.jpg" alt="Custom teacher tumbler full wrap with name in script" loading="lazy">
+        <h3>Custom Teacher <em>Tumbler Wrap</em></h3>
+        <p>Apples, sunflowers, pencils and rulers, a whole teacher story wrapped around one cup. Let us wrap that tumbler for you, your name, your colours, your story, custom made in Toronto.</p>
+        <div class="price">From $25<small>20oz skinny full wrap, any name</small></div>
+        <a class="btn-wa" href="https://wa.me/14378552210?text=Hi%20JakinsCraft%21%20I%27d%20like%20to%20order%20a%20Custom%20Teacher%20Tumbler%20Wrap.%20%28From%20%2425%29">Order on WhatsApp</a>
+      </div>
+      <div class="card" id="toronto-tumbler">
+        <img class="machine-photo" src="assets/gallery/toronto-vintage-tumbler.jpg" alt="Custom Toronto vintage travel collage wrapped on a 40 oz tumbler" loading="lazy">
+        <h3>Custom Toronto Vintage <em>Travel Tumbler</em></h3>
+        <p>Toronto, wrapped around your tumbler. Vintage travel collage with the CN Tower, Rogers Centre, Toronto sign, Casa Loma, St. Lawrence Market, red TTC streetcar and the Islands ferry, printed full wrap. Want your name added, or another city? Let us wrap that tumbler for you.</p>
+        <div class="price">From $35<small>40 oz full wrap, top carry handle</small></div>
+        <a class="btn-wa" href="https://wa.me/14378552210?text=Hi%20JakinsCraft%21%20I%27d%20like%20to%20order%20a%20Custom%20Toronto%20Vintage%20Travel%20Tumbler.%20%28From%20%2435%29">Order on WhatsApp</a>
+      </div>
+      <div class="card" id="gta-tumbler">
+        <img class="machine-photo" src="assets/gallery/gta-style-name-tumbler.jpg" alt="Custom GTA style collage tumbler wrap with Kelvin name in pink script" loading="lazy">
+        <h3>Custom GTA Style <em>Name Tumbler</em></h3>
+        <p>Vice City vibes, wrapped around your tumbler. Game style collage printed full wrap with your name in pink script. Want your name on one? Let us wrap that tumbler for you, custom made in Toronto.</p>
+        <div class="price">From $35<small>Full wrap, any name</small></div>
+        <a class="btn-wa" href="https://wa.me/14378552210?text=Hi%20JakinsCraft%21%20I%27d%20like%20to%20order%20a%20Custom%20GTA%20Style%20Name%20Tumbler.%20%28From%20%2435%29">Order on WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section id="laser-work">
+  <div class="wrap">
+    <div class="eyebrow">Laser Work</div>
+    <h2 class="sec">What we can make</h2>
+    <p class="sub">Prices are starting prices in Canadian dollars, the final quote depends on size and design.</p>
+    <h3 class="work-group">Laser cutting and engraving</h3>
+    <p class="work-note">Cut and engraved on wood, acrylic, glass, leather, slate, denim, paper and more.</p>
+    <div class="work-grid">
+      <div class="work-tile"><img src="assets/samples/wood-dollhouse.jpg" alt="Wooden dollhouse" loading="lazy"><div class="work-cap"><b>Wooden dollhouse</b><span>Powerful cutting</span><div class="work-price">From $85</div></div></div>
+      <div class="work-tile"><img src="assets/samples/wood-mountain.jpg" alt="Layered mountain wood art" loading="lazy"><div class="work-cap"><b>Layered mountain wood art</b><span>Powerful cutting</span><div class="work-price">From $65</div></div></div>
+      <div class="work-tile"><img src="assets/samples/acrylic-motorcycle.jpg" alt="Clear acrylic motorcycle model" loading="lazy"><div class="work-cap"><b>Clear acrylic motorcycle model</b><span>Clear acrylic cutting</span><div class="work-price">From $55</div></div></div>
+      <div class="work-tile"><img src="assets/samples/acrylic-wedding.jpg" alt="Olivia and James wedding sign" loading="lazy"><div class="work-cap"><b>Olivia and James wedding sign</b><span>Cutting and engraving</span><div class="work-price">From $65</div></div></div>
+      <div class="work-tile"><img src="assets/samples/glass-award.jpg" alt="The Legacy Award glass plaque" loading="lazy"><div class="work-cap"><b>The Legacy Award glass plaque</b><span>Surface engraving</span><div class="work-price">From $55</div></div></div>
+      <div class="work-tile"><img src="assets/samples/mm-leather.jpg" alt="Leather cap patch" loading="lazy"><div class="work-cap"><b>Leather cap patch</b><div class="work-price">From $12</div></div></div>
+      <div class="work-tile"><img src="assets/samples/mm-stone.jpg" alt="Slate coasters" loading="lazy"><div class="work-cap"><b>Slate coasters</b><div class="work-price">From $12 each</div></div></div>
+      <div class="work-tile"><img src="assets/samples/mm-silicone.jpg" alt="Silicone phone cases" loading="lazy"><div class="work-cap"><b>Silicone phone cases</b><div class="work-price">From $25</div></div></div>
+      <div class="work-tile"><img src="assets/samples/mm-denim.jpg" alt="Denim jeans" loading="lazy"><div class="work-cap"><b>Denim jeans</b><div class="work-price">From $30</div></div></div>
+      <div class="work-tile"><img src="assets/samples/mm-paper.jpg" alt="Paper anniversary card" loading="lazy"><div class="work-cap"><b>Paper anniversary card</b><div class="work-price">From $15</div></div></div>
+      <div class="work-tile"><img src="assets/samples/mm-rubber.jpg" alt="Rubber stamps" loading="lazy"><div class="work-cap"><b>Rubber stamps</b><div class="work-price">From $20</div></div></div>
+      <div class="work-tile"><img src="assets/samples/door-sign.jpg" alt="Wooden door sign" loading="lazy"><div class="work-cap"><b>Wooden door sign</b><div class="work-price">From $45</div></div></div>
+      <div class="work-tile"><img src="assets/samples/tumbler.jpg" alt="Personalized tumbler" loading="lazy"><div class="work-cap"><b>Personalized tumbler</b><span>Laser engraving</span><div class="work-price">From $35</div></div></div>
+      <div class="work-tile"><img src="assets/samples/glass-ornament.jpg" alt="Glass ornament" loading="lazy"><div class="work-cap"><b>Glass ornament</b><span>Surface engraving</span><div class="work-price">From $20</div></div></div>
+    </div>
+    <h3 class="work-group">Fine detail and metal work</h3>
+    <p class="work-note">Fine detail on crystal and glass, colour, embossing and marking on metal.</p>
+    <div class="work-grid">
+      <div class="work-tile"><img src="assets/samples/wood-cat.jpg" alt="Framed cat portrait" loading="lazy"><div class="work-cap"><b>Framed cat portrait</b><span>High-detail engraving</span><div class="work-price">From $75</div></div></div>
+      <div class="work-tile"><img src="assets/samples/wood-relief.jpg" alt="Wood relief carving" loading="lazy"><div class="work-cap"><b>Wood relief carving</b><span>Char-free relief</span><div class="work-price">From $95</div></div></div>
+      <div class="work-tile"><img src="assets/samples/acrylic-anderson.jpg" alt="Green acrylic Anderson card" loading="lazy"><div class="work-cap"><b>Green acrylic Anderson card</b><span>Fine engraving</span><div class="work-price">From $25</div></div></div>
+      <div class="work-tile"><img src="assets/samples/acrylic-earrings.jpg" alt="Acrylic earrings" loading="lazy"><div class="work-cap"><b>Acrylic earrings</b><div class="work-price">From $25</div></div></div>
+      <div class="work-tile"><img src="assets/samples/glass-wine.jpg" alt="Wine glass, rotary engraving" loading="lazy"><div class="work-cap"><b>Wine glass, rotary engraving</b><span>Fine rotary engraving</span><div class="work-price">From $30</div></div></div>
+      <div class="work-tile"><img src="assets/samples/glass-tajmahal.jpg" alt="Taj Mahal crystal block" loading="lazy"><div class="work-cap"><b>Taj Mahal crystal block</b><span>Inner engraving</span><div class="work-price">From $85</div></div></div>
+      <div class="work-tile"><img src="assets/samples/glass-cameo.jpg" alt="Glass cameo pendant" loading="lazy"><div class="work-cap"><b>Glass cameo pendant</b><span>Relief and cutting</span><div class="work-price">From $30</div></div></div>
+      <div class="work-tile"><img src="assets/samples/metal-sf-plaque.jpg" alt="San Francisco gold plaque" loading="lazy"><div class="work-cap"><b>San Francisco gold plaque</b><span>Metal embossing</span><div class="work-price">From $95</div></div></div>
+      <div class="work-tile"><img src="assets/samples/metal-zebra.jpg" alt="Colour zebra art" loading="lazy"><div class="work-cap"><b>Colour zebra art</b><span>Metal colour engraving</span><div class="work-price">From $85</div></div></div>
+      <div class="work-tile"><img src="assets/samples/metal-tags.jpg" alt="Alpencore metal tags" loading="lazy"><div class="work-cap"><b>Alpencore metal tags</b><span>Batch metal marking</span><div class="work-price">From $10 each</div></div></div>
+      <div class="work-tile"><img src="assets/samples/metal-mountain.jpg" alt="Oval metal mountain" loading="lazy"><div class="work-cap"><b>Oval metal mountain</b><span>Thin metal cutting</span><div class="work-price">From $65</div></div></div>
+      <div class="work-tile"><img src="assets/samples/mm-ceramic.jpg" alt="Ceramic Starry Night plate" loading="lazy"><div class="work-cap"><b>Ceramic Starry Night plate</b><div class="work-price">From $45</div></div></div>
+      <div class="work-tile"><img src="assets/samples/mm-plastic.jpg" alt="Plastic AirPods case" loading="lazy"><div class="work-cap"><b>Plastic AirPods case</b><div class="work-price">From $25</div></div></div>
+      <div class="work-tile"><img src="assets/samples/mm-pearl.jpg" alt="Mother-of-pearl pendant" loading="lazy"><div class="work-cap"><b>Mother-of-pearl pendant</b><div class="work-price">From $45</div></div></div>
+      <div class="work-tile"><img src="assets/samples/mm-pcb.jpg" alt="PCB circuit board" loading="lazy"><div class="work-cap"><b>PCB circuit board</b><div class="work-price">From $40</div></div></div>
+    </div>
+    <h3 class="work-group">Everyday materials and metal marking</h3>
+    <p class="work-note">Metal tags, tumblers and rings, plus slate, denim, wood, glass, leather, paper and acrylic.</p>
+    <div class="work-grid">
+      <div class="work-tile wide"><img src="assets/samples/infrared-panel.jpg" alt="Colour metal tags, tumblers, rings, knives, pendants" loading="lazy"><div class="work-cap"><b>Colour metal tags, tumblers, rings, knives, pendants</b><span>Metals and plastics</span><div class="work-price">From $10</div></div></div>
+      <div class="work-tile wide"><img src="assets/samples/diode-panel.jpg" alt="Slate, denim, wood, glass, leather, paper, acrylic" loading="lazy"><div class="work-cap"><b>Slate, denim, wood, glass, leather, paper, acrylic</b><span>Everyday materials</span><div class="work-price">From $12</div></div></div>
+    </div>
+    <div class="center" style="margin-top:28px"><a class="btn btn-accent" href="https://wa.me/14378552210?text=Hi%20JakinsCraft%21%20I%27m%20interested%20in%20laser%20engraving.%20Here%27s%20what%20I%20need%3A">Ask About a Laser Project on WhatsApp</a></div>
+  </div>
+</section>
+
+
+
+<section id="crystal-3d">
+  <div class="wrap">
+    <div class="eyebrow">3D Crystal &amp; Relief</div>
+    <h2 class="sec">Your photo, carved in 3D</h2>
+    <p class="sub">Send us a photo and AI turns it into a 3D model: a 2.5D relief carved into wood, acrylic or slate, a true 3D portrait floating inside crystal, or a laser-cut 3D ornament. Prices are starting prices in Canadian dollars, the final quote depends on size and design.</p>
+    <h3 class="work-group">2.5D relief, crystal inner engraving &amp; laser-cut</h3>
+    <p class="work-note">256 levels of grey for real depth on relief pieces. Crystal pieces are engraved inside clear K9 crystal with precision laser engraving, nothing printed on top and nothing wears off.</p>
+    <div class="work-grid">
+      <div class="work-tile"><img src="assets/crystal/crystal-portrait-relief.jpg" alt="Portrait relief plaque, wood" loading="lazy"><div class="work-cap"><b>Portrait relief plaque, wood</b><span>2.5D relief · CO2 / Diode</span><div class="work-price">From $115</div></div></div>
+      <div class="work-tile"><img src="assets/crystal/relief-pet-dog.jpg" alt="Pet portrait relief, wood" loading="lazy"><div class="work-cap"><b>Pet portrait relief, wood</b><span>2.5D relief · CO2 / Diode</span><div class="work-price">From $95</div></div></div>
+      <div class="work-tile"><img src="assets/crystal/crystal-family-relief.jpg" alt="Family portrait relief plaque" loading="lazy"><div class="work-cap"><b>Family portrait relief plaque</b><span>2.5D relief · CO2 / Diode</span><div class="work-price">From $125</div></div></div>
+      <div class="work-tile"><img src="assets/crystal/crystal-memorial-relief.jpg" alt="Memorial relief plaque" loading="lazy"><div class="work-cap"><b>Memorial relief plaque</b><span>2.5D relief · CO2 / Diode</span><div class="work-price">From $110</div></div></div>
+      <div class="work-tile"><img src="assets/crystal/relief-stone-eye.jpg" alt="Stone relief art plaque" loading="lazy"><div class="work-cap"><b>Stone relief art plaque</b><span>2.5D relief · CO2 / Diode</span><div class="work-price">From $85</div></div></div>
+      <div class="work-tile"><img src="assets/crystal/relief-wildlife-giraffe.jpg" alt="Wildlife relief plaque, stone" loading="lazy"><div class="work-cap"><b>Wildlife relief plaque, stone</b><span>2.5D relief · CO2 / Diode</span><div class="work-price">From $85</div></div></div>
+      <div class="work-tile"><img src="assets/crystal/relief-slate-eye.jpg" alt="Slate relief plaque" loading="lazy"><div class="work-cap"><b>Slate relief plaque</b><span>2.5D relief · CO2 / Diode</span><div class="work-price">From $55</div></div></div>
+      <div class="work-tile"><img src="assets/crystal/crystal-acrylic-edge-lit.jpg" alt="Acrylic edge-lit relief panel" loading="lazy"><div class="work-cap"><b>Acrylic edge-lit relief panel</b><span>2.5D relief · CO2 / Diode</span><div class="work-price">From $65</div></div></div>
+      <div class="work-tile"><img src="assets/crystal/relief-animal-giraffe.jpg" alt="Animal portrait relief, stone" loading="lazy"><div class="work-cap"><b>Animal portrait relief, stone</b><span>2.5D relief · CO2 / Diode</span><div class="work-price">From $85</div></div></div>
+      <div class="work-tile"><img src="assets/crystal/house-ornament-reindeer.jpg" alt="3D house ornament, reindeer" loading="lazy"><div class="work-cap"><b>3D house ornament, reindeer</b><span>Laser-cut · CO2 / Diode</span><div class="work-price">From $20</div></div></div>
+      <div class="work-tile"><img src="assets/crystal/crystal-portrait-block.jpg" alt="Crystal photo block, portrait" loading="lazy"><div class="work-cap"><b>Crystal photo block, portrait</b><span>Inner engraving</span><div class="work-price">From $65</div></div></div>
+      <div class="work-tile"><img src="assets/crystal/crystal-wedding-block.jpg" alt="Couple portrait crystal block" loading="lazy"><div class="work-cap"><b>Couple portrait crystal block</b><span>Inner engraving</span><div class="work-price">From $75</div></div></div>
+      <div class="work-tile"><img src="assets/crystal/crystal-music-code-block.jpg" alt="Crystal photo block with music code" loading="lazy"><div class="work-cap"><b>Crystal photo block with music code</b><span>Inner engraving</span><div class="work-price">From $75</div></div></div>
+      <div class="work-tile"><img src="assets/crystal/crystal-jellyfish-cube.jpg" alt="Crystal art cube" loading="lazy"><div class="work-cap"><b>Crystal art cube</b><span>Inner engraving</span><div class="work-price">From $70</div></div></div>
+      <div class="work-tile"><img src="assets/crystal/crystal-keychain-pendant.jpg" alt="Crystal keychain, name pendant" loading="lazy"><div class="work-cap"><b>Crystal keychain, name pendant</b><span>Inner engraving</span><div class="work-price">From $25</div></div></div>
+      <div class="work-tile"><img src="assets/crystal/crystal-led-family.jpg" alt="LED night light, portrait block" loading="lazy"><div class="work-cap"><b>LED night light, portrait block</b><span>Inner engraving</span><div class="work-price">From $85</div></div></div>
+      <div class="work-tile"><img src="assets/crystal/crystal-heart-keepsake.jpg" alt="Heart keepsake, portrait" loading="lazy"><div class="work-cap"><b>Heart keepsake, portrait</b><span>Inner engraving</span><div class="work-price">From $55</div></div></div>
+      <div class="work-tile"><img src="assets/crystal/crystal-pug-cube.jpg" alt="Pet memorial crystal cube" loading="lazy"><div class="work-cap"><b>Pet memorial crystal cube</b><span>Inner engraving</span><div class="work-price">From $65</div></div></div>
+      <div class="work-tile"><img src="assets/crystal/crystal-galaxy-ball.jpg" alt="Crystal ball, galaxy" loading="lazy"><div class="work-cap"><b>Crystal ball, galaxy</b><span>Inner engraving</span><div class="work-price">From $75</div></div></div>
+      <div class="work-tile"><img src="assets/crystal/crystal-eiffel-block.jpg" alt="Landmark crystal block" loading="lazy"><div class="work-cap"><b>Landmark crystal block</b><span>Inner engraving</span><div class="work-price">From $65</div></div></div>
+      <div class="work-tile"><img src="assets/crystal/crystal-city-block.jpg" alt="Cityscape crystal block" loading="lazy"><div class="work-cap"><b>Cityscape crystal block</b><span>Inner engraving</span><div class="work-price">From $60</div></div></div>
+    </div>
+    <div class="center" style="margin-top:28px"><a class="btn btn-accent" href="https://wa.me/14378552210?text=Hi%20JakinsCraft%21%20I%27m%20interested%20in%20a%203D%20crystal%20or%20relief%20keepsake.%20Here%27s%20what%20I%20need%3A">Ask About a 3D Keepsake on WhatsApp</a></div>
+  </div>
+</section>
+
+
+
+<section id="zodiac">
+  <div class="wrap">
+    <div class="eyebrow">Zodiac Birthday Gifts</div>
+    <h2 class="sec">Their sign, made personal</h2>
+    <p class="sub">A birthday gift with their star sign on it, personalized with their name and their constellation chart, mapped from their birth date, time and place. Pick their sign, Aries, Taurus, Gemini, Cancer, Leo, Virgo, Libra, Scorpio, Sagittarius, Capricorn, Aquarius or Pisces, and we engrave the chart as a 2.5D relief plaque in wood, acrylic or slate, a rectangular acrylic plaque, a circular light sign or a laser-cut ornament, or inside crystal as a cube or a glass sphere on a wooden LED base. The sign tiles below are JakinsCraft sample previews of the finished crystal form, each sign's constellation chart engraved in a crystal block on a wooden LED base. Prices are starting prices in Canadian dollars, the final quote depends on size and design.</p>
+    <h3 class="work-group">Zodiac relief plaques &amp; crystal</h3>
+    <p class="work-note">One plaque per sign, carved with the precision lasers, personalized with a name, birth date, time and place, so the star chart is theirs, not just their sign. Crystal pieces are engraved inside clear K9/K5 crystal with precision laser engraving, a crystal cube or a glass sphere on a wooden LED base, nothing printed on top and nothing wears off. The four crystal-form photos are Atomm's samples; the twelve sign tiles are JakinsCraft sample previews.</p>
+    <div class="work-grid">
+      <div class="work-tile"><img src="assets/zodiac/zodiac-aries.jpg" alt="Aries relief plaque, personalized" loading="lazy"><div class="work-cap"><b>Aries relief plaque, personalized</b><span>2.5D relief · Mar 21 - Apr 19</span><div class="work-price">From $65</div></div></div>
+      <div class="work-tile"><img src="assets/zodiac/zodiac-taurus.jpg" alt="Taurus relief plaque, personalized" loading="lazy"><div class="work-cap"><b>Taurus relief plaque, personalized</b><span>2.5D relief · Apr 20 - May 20</span><div class="work-price">From $65</div></div></div>
+      <div class="work-tile"><img src="assets/zodiac/zodiac-gemini.jpg" alt="Gemini relief plaque, personalized" loading="lazy"><div class="work-cap"><b>Gemini relief plaque, personalized</b><span>2.5D relief · May 21 - Jun 20</span><div class="work-price">From $65</div></div></div>
+      <div class="work-tile"><img src="assets/zodiac/zodiac-cancer.jpg" alt="Cancer relief plaque, personalized" loading="lazy"><div class="work-cap"><b>Cancer relief plaque, personalized</b><span>2.5D relief · Jun 21 - Jul 22</span><div class="work-price">From $65</div></div></div>
+      <div class="work-tile"><img src="assets/zodiac/zodiac-leo.jpg" alt="Leo relief plaque, personalized" loading="lazy"><div class="work-cap"><b>Leo relief plaque, personalized</b><span>2.5D relief · Jul 23 - Aug 22</span><div class="work-price">From $65</div></div></div>
+      <div class="work-tile"><img src="assets/zodiac/zodiac-virgo.jpg" alt="Virgo relief plaque, personalized" loading="lazy"><div class="work-cap"><b>Virgo relief plaque, personalized</b><span>2.5D relief · Aug 23 - Sep 22</span><div class="work-price">From $65</div></div></div>
+      <div class="work-tile"><img src="assets/zodiac/zodiac-libra.jpg" alt="Libra relief plaque, personalized" loading="lazy"><div class="work-cap"><b>Libra relief plaque, personalized</b><span>2.5D relief · Sep 23 - Oct 22</span><div class="work-price">From $65</div></div></div>
+      <div class="work-tile"><img src="assets/zodiac/zodiac-scorpio.jpg" alt="Scorpio relief plaque, personalized" loading="lazy"><div class="work-cap"><b>Scorpio relief plaque, personalized</b><span>2.5D relief · Oct 23 - Nov 21</span><div class="work-price">From $65</div></div></div>
+      <div class="work-tile"><img src="assets/zodiac/zodiac-sagittarius.jpg" alt="Sagittarius relief plaque, personalized" loading="lazy"><div class="work-cap"><b>Sagittarius relief plaque, personalized</b><span>2.5D relief · Nov 22 - Dec 21</span><div class="work-price">From $65</div></div></div>
+      <div class="work-tile"><img src="assets/zodiac/zodiac-capricorn.jpg" alt="Capricorn relief plaque, personalized" loading="lazy"><div class="work-cap"><b>Capricorn relief plaque, personalized</b><span>2.5D relief · Dec 22 - Jan 19</span><div class="work-price">From $65</div></div></div>
+      <div class="work-tile"><img src="assets/zodiac/zodiac-aquarius.jpg" alt="Aquarius relief plaque, personalized" loading="lazy"><div class="work-cap"><b>Aquarius relief plaque, personalized</b><span>2.5D relief · Jan 20 - Feb 18</span><div class="work-price">From $65</div></div></div>
+      <div class="work-tile"><img src="assets/zodiac/zodiac-pisces.jpg" alt="Pisces relief plaque, personalized" loading="lazy"><div class="work-cap"><b>Pisces relief plaque, personalized</b><span>2.5D relief · Feb 19 - Mar 20</span><div class="work-price">From $65</div></div></div>
+      <div class="work-tile"><img src="assets/zodiac/zodiac-crystal-block.jpg" alt="Zodiac crystal block, personalized" loading="lazy"><div class="work-cap"><b>Zodiac crystal block, personalized</b><span>Inner engraving</span><div class="work-price">From $75</div></div></div>
+      <div class="work-tile"><img src="assets/zodiac/zodiac-led-night-light.jpg" alt="Zodiac LED night light, crystal" loading="lazy"><div class="work-cap"><b>Zodiac LED night light, crystal</b><span>Inner engraving</span><div class="work-price">From $85</div></div></div>
+      <div class="work-tile"><img src="assets/zodiac/zodiac-crystal-pendant.jpg" alt="Zodiac crystal pendant" loading="lazy"><div class="work-cap"><b>Zodiac crystal pendant</b><span>Inner engraving</span><div class="work-price">From $30</div></div></div>
+      <div class="work-tile"><img src="assets/zodiac/zodiac-constellation-ball.jpg" alt="Zodiac constellation crystal ball" loading="lazy"><div class="work-cap"><b>Zodiac constellation crystal ball</b><span>Inner engraving</span><div class="work-price">From $75</div></div></div>
+    </div>
+    <div class="center" style="margin-top:28px"><a class="btn btn-accent" href="https://wa.me/14378552210?text=Hi%20JakinsCraft%21%20I%27m%20interested%20in%20a%20zodiac%20birthday%20gift.%20Here%27s%20what%20I%20need%3A">Ask About a Zodiac Gift on WhatsApp</a></div>
+  </div>
+</section>
+
+
+
+<section id="music-frames">
+  <div class="wrap">
+    <div class="eyebrow">Music Photo Frames</div>
+    <h2 class="sec">Your song, in a frame</h2>
+    <p class="sub">Your favourite photo and your song, built into a layered laser-cut frame: a front with a photo window, a spacer with a photo pocket, and a back with a finger notch, so the photo slides in and out. We engrave the song title, artist and play time, and your scannable Spotify code, so a phone scan plays the song. You supply your own Spotify code, made free in the Spotify app, and your photo. Available now in wood or acrylic. Frames are sized in millimetres, standard 140 x 220 mm. Photos are Atomm's samples of the finished frames. Prices are starting prices in Canadian dollars, the final quote depends on size and design.</p>
+    <h3 class="work-group">Available now — laser-cut music frames</h3>
+    <p class="work-note">Cut and engraved with the precision lasers, three layers for real 3D depth.</p>
+    <div class="work-grid">
+      <div class="work-tile"><img src="assets/music-frames/music-frame-standard.jpg" alt="Music photo frame, standard size (140 x 220 mm)" loading="lazy"><div class="work-cap"><b>Music photo frame, standard size (140 x 220 mm)</b><span>Laser-cut · CO2 / Diode</span><div class="work-price">From $45</div></div></div>
+      <div class="work-tile"><img src="assets/music-frames/music-frame-large.jpg" alt="Music photo frame, custom size" loading="lazy"><div class="work-cap"><b>Music photo frame, custom size</b><span>Laser-cut · CO2 / Diode</span><div class="work-price">From $55</div></div></div>
+      <div class="work-tile"><img src="assets/music-frames/music-frame-stand.jpg" alt="Music photo frame with display stand" loading="lazy"><div class="work-cap"><b>Music photo frame with display stand</b><span>Laser-cut · CO2 / Diode</span><div class="work-price">From $55</div></div></div>
+      <div class="work-tile"><img src="assets/music-frames/music-frame-heart.jpg" alt="Music photo frame with engraved heart" loading="lazy"><div class="work-cap"><b>Music photo frame with engraved heart</b><span>Laser-cut · CO2 / Diode</span><div class="work-price">From $50</div></div></div>
+    </div>
+    <div class="center" style="margin-top:28px"><a class="btn btn-accent" href="https://wa.me/14378552210?text=Hi%20JakinsCraft%21%20I%27m%20interested%20in%20a%20music%20photo%20frame.%20Here%27s%20what%20I%20need%3A">Ask About a Music Frame on WhatsApp</a></div>
+  </div>
+</section>
+
+
+
+<section id="word-tiles">
+  <div class="wrap">
+    <div class="eyebrow">Family Word Tiles</div>
+    <h2 class="sec">Your family, in tiles</h2>
+    <p class="sub">Your family names and the words that mean something, arranged into one connected crossword layout, where matching letters cross and share a tile. We laser-cut and engrave each tile in wood, plywood, MDF or acrylic, or UV-print the whole layout onto an acrylic panel . You pick the words, the tile size, the letter style, and point numbers on or off. A backing board, frame or stand is extra unless the listing says it is included. Photos are Atomm's samples and JakinsCraft design previews. Prices are starting prices in Canadian dollars, the final quote depends on size and design.</p>
+    <h3 class="work-group">Family word tile displays</h3>
+    <p class="work-note">Up to 20 words per layout, every word included, letters in Classic Bold, Traditional Serif or Typewriter, with Scrabble-style point numbers on or off.</p>
+    <div class="work-grid">
+      <div class="work-tile"><img src="assets/word-tiles/family-word-tile-studio.jpg" alt="Family word tile wall display, small, up to 10 words" loading="lazy"><div class="work-cap"><b>Family word tile wall display, small, up to 10 words</b><span>Laser-cut · CO2 / Diode</span><div class="work-price">From $65</div></div></div>
+      <div class="work-tile"><img src="assets/word-tiles/word-tile-medium.jpg" alt="Family word tile wall display, medium, up to 15 words" loading="lazy"><div class="work-cap"><b>Family word tile wall display, medium, up to 15 words</b><span>Laser-cut · CO2 / Diode</span><div class="work-price">From $85</div></div></div>
+      <div class="work-tile"><img src="assets/word-tiles/word-tile-large.jpg" alt="Family word tile wall display, large, up to 20 words" loading="lazy"><div class="work-cap"><b>Family word tile wall display, large, up to 20 words</b><span>Laser-cut · CO2 / Diode</span><div class="work-price">From $115</div></div></div>
+      <div class="work-tile"><img src="assets/word-tiles/word-tile-wedding.jpg" alt="Wedding keepsake word tile set" loading="lazy"><div class="work-cap"><b>Wedding keepsake word tile set</b><span>Laser-cut · CO2 / Diode</span><div class="work-price">From $95</div></div></div>
+      <div class="work-tile"><img src="assets/word-tiles/word-tile-tabletop.jpg" alt="Tabletop word tile sign" loading="lazy"><div class="work-cap"><b>Tabletop word tile sign</b><span>Laser-cut · CO2 / Diode</span><div class="work-price">From $55</div></div></div>
+      <div class="work-tile"><img src="assets/word-tiles/word-tile-uv-acrylic.jpg" alt="UV-printed word tile set, acrylic panel" loading="lazy"><div class="work-cap"><b>UV-printed word tile set, acrylic panel</b><span>UV print · our studio.</span><div class="work-price">From $75</div></div></div>
+    </div>
+    <div class="center" style="margin-top:28px"><a class="btn btn-accent" href="https://wa.me/14378552210?text=Hi%20JakinsCraft%21%20I%27m%20interested%20in%20a%20family%20word%20tile%20display.%20Here%27s%20what%20I%20need%3A">Ask About a Word Tile Display on WhatsApp</a></div>
+  </div>
+</section>
+
+
+
+<section id="baby-blocks">
+  <div class="wrap">
+    <div class="eyebrow">Baby Photo Blocks</div>
+    <h2 class="sec">Welcome, little one</h2>
+    <p class="sub">Your baby's photo, name and birth details on a block that stands on the shelf, in one of 7 shapes: rectangle, arch, oval, round, scalloped, cloud or heart. We UV-print it in full color on clear acrylic or laser-engrave it in greys into birch, walnut, black or clear acrylic. Every block comes with its stand, a slot base with an engraved line in front or two slot-on feet, and an optional raised name in gold, silver or rose gold mirror acrylic. You supply the photo and the birth details, name, date, time, weight, length and hospital, and pick from 12 templates, 3 layouts, 8 color themes, 8 artworks and 12 fonts. Photos are Atomm's samples of the finished blocks. Prices are starting prices in Canadian dollars, the final quote depends on size and design.</p>
+    <h3 class="work-group">Baby photo blocks</h3>
+    <p class="work-note">Stand included with every block. Raised name layer in mirror acrylic, 2-3 mm thick.</p>
+    <div class="work-grid">
+      <div class="work-tile"><img src="assets/baby-blocks/baby-photo-block-sample.jpg" alt="Baby photo block, UV-printed, clear acrylic" loading="lazy"><div class="work-cap"><b>Baby photo block, UV-printed, clear acrylic</b><span>UV print · our studio.</span><div class="work-price">From $65</div></div></div>
+      <div class="work-tile"><img src="assets/baby-blocks/baby-block-engraved.jpg" alt="Baby photo block, laser-engraved, wood or acrylic" loading="lazy"><div class="work-cap"><b>Baby photo block, laser-engraved, wood or acrylic</b><span>Laser engrave · CO2 / Diode</span><div class="work-price">From $55</div></div></div>
+      <div class="work-tile"><img src="assets/baby-blocks/baby-block-raised-name.jpg" alt="Baby photo block with raised mirror name" loading="lazy"><div class="work-cap"><b>Baby photo block with raised mirror name</b><span>Mirror acrylic name · Laser-cut</span><div class="work-price">From $75</div></div></div>
+      <div class="work-tile"><img src="assets/baby-blocks/baby-block-set-two.jpg" alt="Baby photo block set, twins or siblings, two blocks" loading="lazy"><div class="work-cap"><b>Baby photo block set, twins or siblings, two blocks</b><span>UV print or laser engrave</span><div class="work-price">From $95</div></div></div>
+    </div>
+    <div class="center" style="margin-top:28px"><a class="btn btn-accent" href="https://wa.me/14378552210?text=Hi%20JakinsCraft%21%20I%27m%20interested%20in%20a%20baby%20photo%20block.%20Here%27s%20what%20I%20need%3A">Ask About a Baby Photo Block on WhatsApp</a></div>
+  </div>
+</section>
+
+
+
+<section id="gift-card">
+  <div class="wrap">
+    <div class="eyebrow">Gift Card Boxes</div>
+    <h2 class="sec">A gift card, worth opening</h2>
+    <p class="sub">A gift card deserves better than an envelope. This is a rigid laser-cut holder box, a glued sleeve with a sliding inner drawer that holds a standard gift or credit card (85.5 x 54 mm), with an engraved front and a knob that rides in a slot. Box size 102 x 65 x 20 mm, cut from 3 mm plywood, MDF or acrylic. Pick one of 6 occasion designs, Birthday, Christmas Day, Father's Day, Mother's Day, Wedding Day or Wedding Day 2, or your own custom text and decorations from 35 fonts and the Christmas, Halloween, Wedding, Flora and Fauna, Stars and Moon and New Year Party elements. You supply the message, name, occasion and material, the gift card itself is not included. Photos are Atomm's samples of the finished boxes. Prices are starting prices in Canadian dollars, the final quote depends on size and design.</p>
+    <h3 class="work-group">Gift card holder boxes</h3>
+    <p class="work-note">Sliding-lid drawer box, engraved front, knob in slot. One SVG export, every part laid out flat, ready to cut.</p>
+    <div class="work-grid">
+      <div class="work-tile"><img src="assets/gift-card/gift-card-birthday.jpg" alt="Gift card holder box, Birthday" loading="lazy"><div class="work-cap"><b>Gift card holder box, Birthday</b><span>Laser-cut · 3 mm plywood / MDF / acrylic</span><div class="work-price">From $20</div></div></div>
+      <div class="work-tile"><img src="assets/gift-card/gift-card-christmas.jpg" alt="Gift card holder box, Christmas Day" loading="lazy"><div class="work-cap"><b>Gift card holder box, Christmas Day</b><span>Laser-cut · 3 mm plywood / MDF / acrylic</span><div class="work-price">From $20</div></div></div>
+      <div class="work-tile"><img src="assets/gift-card/gift-card-fathers-day.jpg" alt="Gift card holder box, Father's Day" loading="lazy"><div class="work-cap"><b>Gift card holder box, Father's Day</b><span>Laser-cut · 3 mm plywood / MDF / acrylic</span><div class="work-price">From $20</div></div></div>
+      <div class="work-tile"><img src="assets/gift-card/gift-card-mothers-day.jpg" alt="Gift card holder box, Mother's Day" loading="lazy"><div class="work-cap"><b>Gift card holder box, Mother's Day</b><span>Laser-cut · 3 mm plywood / MDF / acrylic</span><div class="work-price">From $20</div></div></div>
+      <div class="work-tile"><img src="assets/gift-card/gift-card-wedding.jpg" alt="Gift card holder box, Wedding Day" loading="lazy"><div class="work-cap"><b>Gift card holder box, Wedding Day</b><span>Laser-cut · 3 mm plywood / MDF / acrylic</span><div class="work-price">From $25</div></div></div>
+      <div class="work-tile"><img src="assets/gift-card/gift-card-wedding-2.jpg" alt="Gift card holder box, Wedding Day 2" loading="lazy"><div class="work-cap"><b>Gift card holder box, Wedding Day 2</b><span>Laser-cut · 3 mm plywood / MDF / acrylic</span><div class="work-price">From $25</div></div></div>
+      <div class="work-tile"><img src="assets/gift-card/gift-card-drawer-open.jpg" alt="Gift card holder box, custom occasion" loading="lazy"><div class="work-cap"><b>Gift card holder box, custom occasion</b><span>Laser-cut · Your text and elements</span><div class="work-price">From $25</div></div></div>
+    </div>
+    <div class="center" style="margin-top:28px"><a class="btn btn-accent" href="https://wa.me/14378552210?text=Hi%20JakinsCraft%21%20I%27m%20interested%20in%20a%20gift%20card%20holder%20box.%20Here%27s%20what%20I%20need%3A">Ask About a Gift Card Box on WhatsApp</a></div>
+  </div>
+</section>
+
+
+
+<section id="christmas-nails">
+  <div class="wrap">
+    <div class="eyebrow">Christmas Nails</div>
+    <h2 class="sec">Festive nails, made to order</h2>
+    <p class="sub">UV-printed press-on nails with Christmas designs, made to order in your size, reusable. Pick a set of 10 in mixed Christmas designs, add the application kit with glue, file, buffer, adhesive tabs and wipes, go bigger with a set of 20, or send us your own design or photo for a custom set of 10. The photo is a sample design from the the maker community. Prices are starting prices in Canadian dollars, the final quote depends on size and design.</p>
+    <h3 class="work-group">Christmas press-on nails</h3>
+    <p class="work-note">Made to order in your size. Reusable press-on nails.</p>
+    <div class="work-grid">
+      <div class="work-tile"><img src="assets/nails/christmas-nails-set.jpg" alt="Christmas press-on nails, set of 10, mixed designs" loading="lazy"><div class="work-cap"><b>Christmas press-on nails, set of 10, mixed designs</b><span>UV print · our studio.</span><div class="work-price">From $45</div></div></div>
+      <div class="work-tile"><img src="assets/nails/christmas-nails-bottom-row.jpg" alt="Christmas press-on nails, set of 10 with application kit" loading="lazy"><div class="work-cap"><b>Christmas press-on nails, set of 10 with application kit</b><span>UV print · our studio.</span><div class="work-price">From $55</div></div></div>
+      <div class="work-tile"><img src="assets/nails/christmas-nails-top-row.jpg" alt="Christmas press-on nails, set of 20" loading="lazy"><div class="work-cap"><b>Christmas press-on nails, set of 20</b><span>UV print · our studio.</span><div class="work-price">From $80</div></div></div>
+      <div class="work-tile"><img src="assets/nails/christmas-nails-gingerbread.jpg" alt="Custom Christmas press-on nails, your design or photo, set of 10" loading="lazy"><div class="work-cap"><b>Custom Christmas press-on nails, your design or photo, set of 10</b><span>UV print · our studio.</span><div class="work-price">From $65</div></div></div>
+    </div>
+    <div class="center" style="margin-top:28px"><a class="btn btn-accent" href="https://wa.me/14378552210?text=Hi%20JakinsCraft%21%20I%27m%20interested%20in%20Christmas%20press-on%20nails.%20Here%27s%20what%20I%20need%3A">Ask About Christmas Nails on WhatsApp</a></div>
+  </div>
+</section>
+
+
+
+<section id="christmas-wine-holders">
+  <div class="wrap">
+    <div class="eyebrow">Christmas Wine Bottle Holders</div>
+    <h2 class="sec">Dress up a bottle for Christmas</h2>
+    <p class="sub">Laser-cut wooden wine bottle holders in four festive designs, reindeer, Santa, snowman and elf. Each one holds a standard wine bottle and turns the bottle into a gift on its own. Prices are starting prices in Canadian dollars, the final quote depends on size and design.</p>
+    <h3 class="work-group">Christmas wine bottle holders</h3>
+    <p class="work-note">Laser-cut wood, holds one standard wine bottle. Pick your character.</p>
+    <div class="work-grid">
+      <div class="work-tile"><img src="assets/christmas-wine-holders/wine-holder-reindeer.jpg" alt="Christmas wine bottle holder, reindeer" loading="lazy"><div class="work-cap"><b>Christmas wine bottle holder, reindeer</b><span>Laser-cut wood</span><div class="work-price">From $35</div></div></div>
+      <div class="work-tile"><img src="assets/christmas-wine-holders/wine-holder-santa.jpg" alt="Christmas wine bottle holder, Santa" loading="lazy"><div class="work-cap"><b>Christmas wine bottle holder, Santa</b><span>Laser-cut wood</span><div class="work-price">From $35</div></div></div>
+      <div class="work-tile"><img src="assets/christmas-wine-holders/wine-holder-snowman.jpg" alt="Christmas wine bottle holder, snowman" loading="lazy"><div class="work-cap"><b>Christmas wine bottle holder, snowman</b><span>Laser-cut wood</span><div class="work-price">From $35</div></div></div>
+      <div class="work-tile"><img src="assets/christmas-wine-holders/wine-holder-elf.jpg" alt="Christmas wine bottle holder, elf" loading="lazy"><div class="work-cap"><b>Christmas wine bottle holder, elf</b><span>Laser-cut wood</span><div class="work-price">From $35</div></div></div>
+    </div>
+    <div class="center" style="margin-top:28px"><a class="btn btn-accent" href="https://wa.me/14378552210?text=Hi%20JakinsCraft%21%20I%27m%20interested%20in%20a%20Christmas%20wine%20bottle%20holder.%20Here%27s%20what%20I%20need%3A">Ask About a Wine Bottle Holder on WhatsApp</a></div>
+  </div>
+</section>
+
+
+<section id="quote">
+  <div class="wrap">
+    <div class="eyebrow" style="text-align:center">Custom Quote</div>
+    <h2 class="sec" style="text-align:center">Build your order</h2>
+    <p class="sub" style="text-align:center;margin-left:auto;margin-right:auto">Fill this in and we'll open WhatsApp with your order typed out — just hit send.</p>
+    <div class="panel">
+      <div class="field">
+        <label for="q-name">Your name</label>
+        <input id="q-name" type="text" placeholder="e.g. Jane Doe" autocomplete="name">
+      </div>
+      <div class="row2">
+        <div class="field">
+          <label for="q-product">Product</label>
+          <select id="q-product">
+            <option>NFC &amp; QR Business Pendant</option>
+            <option>Ontario Plate NFC Card</option>
+            <option>Custom UV Printing</option>
+            <option>Custom QR Keychain</option>
+            <option>Custom NFC &amp; QR Keychain</option>
+            <option>Custom Teacher Tumbler Wrap</option>
+            <option>Custom Toronto Vintage Travel Tumbler</option>
+            <option>Custom GTA Style Name Tumbler</option>
+            <option>Custom 3D Printing</option>
+            <option>Laser Engraving</option>
+            <option>Laser Cutting</option>
+            <option>Bulk / Corporate Order</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="q-qty">Quantity</label>
+          <input id="q-qty" type="number" min="1" value="1">
+        </div>
+      </div>
+      <div class="field">
+        <label for="q-design">Describe your design</label>
+        <textarea id="q-design" placeholder="e.g. My real-estate logo in navy and purple, QR linking to my listings page…"></textarea>
+      </div>
+      <div class="field">
+        <label>Your design files</label>
+        <label class="file-pick" for="q-files">Choose design files</label>
+        <input id="q-files" type="file" accept="image/*,.pdf,.svg" multiple hidden>
+        <div class="file-list" id="q-file-list"></div>
+        <p class="file-note file-error" id="q-file-msg" hidden></p>
+        <p class="file-note">WhatsApp can't take the files straight from the website, so after WhatsApp opens, attach your design files in the chat before you hit send.</p>
+        <p class="file-note">Your files stay on your device until you attach them in WhatsApp.</p>
+      </div>
+      <a class="btn btn-accent" id="q-send" href="#" style="display:block;text-align:center">Send Order via WhatsApp</a>
+      <p class="hint" id="q-file-reminder">WhatsApp is open, attach your design files in the chat before you hit send.</p>
+      <p class="hint">No account, no checkout — your order opens right in WhatsApp.</p>
+    </div>
+  </div>
+</section>
+
+<section id="bulk">
+  <div class="wrap">
+    <div class="eyebrow">Bulk &amp; Corporate</div>
+    <h2 class="sec">Put your brand in every hand</h2>
+    <p class="sub">Branded pendants and keychains are walking business cards. We handle bulk runs for teams and businesses across the GTA.</p>
+    <div class="accent-rule" style="margin:0 0 28px"></div>
+    <div class="bulk-grid">
+      <div class="bulk-card"><h3>🏠 Realtors</h3><p>Hand clients a pendant that opens your listings, contact card and reviews with one tap. memorable at every open house.</p></div>
+      <div class="bulk-card"><h3>💈 Salons &amp; Barbershops</h3><p>QR keychains linking to your booking page — clients rebook in one scan, and your logo travels on their keys.</p></div>
+      <div class="bulk-card"><h3>🍽️ Restaurants &amp; Cafés</h3><p>Table-ready QR pieces for menus, Wi-Fi and reviews. Branded, scannable, and easy to reprint for new locations.</p></div>
+    </div>
+    <div class="center"><a class="btn btn-accent" href="https://wa.me/14378552210?text=Hi%20JakinsCraft%21%20I%27m%20interested%20in%20a%20bulk%20/%20corporate%20order.%20Let%27s%20talk.">Discuss a Bulk Order on WhatsApp</a></div>
+  </div>
+</section>
+
+<section id="gallery">
+  <div class="wrap">
+    <div class="eyebrow">Gallery</div>
+    <h2 class="sec">Fresh from the printer</h2>
+    <p class="sub">Real work, fresh from the printer.</p>
+    <div class="accent-rule" style="margin:0 0 28px"></div>
+    <div class="gal">
+      <div class="tile tile-photo"><img src="assets/gallery/canvas-portrait-trem-pair.jpg" alt="Framed painted portrait prints — pair on display" loading="lazy"></div>
+      <div class="tile tile-photo"><img src="assets/gallery/canvas-portrait-trem-suit.jpg" alt="Framed painted portrait print — suit and striped tie" loading="lazy"></div>
+      <div class="tile tile-photo"><img src="assets/gallery/canvas-portrait-trem-floral.jpg" alt="Framed painted portrait print — floral top" loading="lazy"></div>
+      <div class="tile tile-photo"><img src="assets/gallery/canvas-portrait-hat.jpg" alt="Custom canvas portrait print — man in a wide-brim hat and glasses, framed" loading="lazy"></div>
+      <div class="tile tile-photo"><img src="assets/gallery/canvas-portrait-glasses.jpg" alt="Custom canvas portrait print — man with glasses and beard on canvas" loading="lazy"></div>
+      <div class="tile tile-photo"><img src="assets/fb/nfc-pendant.jpg" alt="Custom NFC & QR code business logo pendant" loading="lazy"></div>
+      <div class="tile tile-photo"><img src="assets/gallery/tumbler-man-of-faith.jpg" alt="Custom printed tumbler — A Man of Faith" loading="lazy"></div>
+      <div class="tile tile-photo"><img src="assets/gallery/hoodie-ahead-art.jpg" alt="Custom printed hoodie — Ahead Art Gallery" loading="lazy"></div>
+      <div class="tile tile-photo"><img src="assets/gallery/canvas-portrait-child.jpg" alt="Custom canvas portrait print — child in traditional attire" loading="lazy"></div>
+      <div class="tile tile-photo"><img src="assets/gallery/canvas-portrait-gele.jpg" alt="Custom canvas portrait print — gele headwrap" loading="lazy"></div>
+      <div class="tile tile-photo"><img src="assets/gallery/canvas-portrait-pizza.jpg" alt="Custom canvas portrait print" loading="lazy"></div>
+      <div class="tile tile-photo"><img src="assets/gallery/canvas-portrait-braids.jpg" alt="Custom canvas portrait print — braided hair" loading="lazy"></div>
+      <div class="tile tile-photo"><img src="assets/gallery/canvas-portrait-boy-beads.jpg" alt="Custom canvas portrait print — coral beads" loading="lazy"></div>
+      <div class="tile tile-photo"><img src="assets/gallery/canvas-portraits-pair.jpg" alt="Custom canvas portrait prints" loading="lazy"></div>
+      <div class="tile tile-photo"><img src="assets/gallery/hoodie-hiphop-bunny.jpg" alt="Custom printed hoodie — Hip Hop bunny" loading="lazy"></div>
+      <div class="tile tile-photo"><img src="assets/gallery/tee-mom-life.jpg" alt="Custom printed t-shirt — Mom Life" loading="lazy"></div>
+      <div class="tile tile-photo"><img src="assets/gallery/tee-monkey-dj.jpg" alt="Custom printed t-shirt — DJ monkey" loading="lazy"></div>
+      <div class="tile tile-photo"><img src="assets/gallery/keychain-botb-arena.jpg" alt="Custom printed keychain — BOTB Arena" loading="lazy"></div>
+      <div class="tile tile-photo"><img src="assets/gallery/keychains-instagram.jpg" alt="Custom Instagram QR keychains" loading="lazy"></div>
+      <div class="tile tile-photo"><img src="assets/gallery/pens-trem-engraved.jpg" alt="Laser-engraved bamboo pens" loading="lazy"></div>
+      <div class="tile tile-photo"><img src="assets/gallery/tumbler-summer-vibes.jpg" alt="Custom UV-printed tumbler — Summer Vibes" loading="lazy"></div>
+      <div class="tile tile-photo"><img src="assets/gallery/tumbler-man-of-faith.jpg" alt="Custom printed tumbler" loading="lazy"></div>
+      <div class="tile tile-photo"><img src="assets/gallery/gta6-couple-framed-wall.jpg" alt="Custom framed portrait print — couple portrait in GTA 6 style, framed and hanging on the wall" loading="lazy"></div>
+      <div class="tile tile-photo"><img src="assets/gallery/gallery-wall-family-frames.jpg" alt="Family gallery wall — ten framed 4x6 prints in a collage frame, family photos and custom art" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="fbrand">Jakins<em>Craft</em></div>
+    <div>Custom UV-printed gear · Toronto, Canada</div>
+    <div class="foot-links"><a href="#products">Products</a><a href="#laser-work">Laser Work</a><a href="#crystal-3d">3D Crystal</a><a href="#quote">Get a Quote</a><a href="#bulk">Bulk Orders</a><a href="#gallery">Gallery</a></div>
+    <div>Laser Engraving · UV Printing · 3D Printing</div>
+    <div class="powered">Powered by <b>@jakinsCraft</b></div>
+  </div>
+</footer>
+
+<script>
+const WA_NUMBER = "14378552210";
+const MAX_FILES = 5;
+const MAX_FILE_MB = 10;
+const pickedFiles = [];
+const qFilesInput = document.getElementById("q-files");
+const qFileList = document.getElementById("q-file-list");
+const qFileMsg = document.getElementById("q-file-msg");
+function qFileNote(text) {
+  if (text) { qFileMsg.textContent = text; qFileMsg.hidden = false; }
+  else { qFileMsg.textContent = ""; qFileMsg.hidden = true; }
+}
+function renderPickedFiles() {
+  qFileList.innerHTML = "";
+  pickedFiles.forEach(function (file, idx) {
+    const item = document.createElement("div");
+    item.className = "file-item";
+    const remove = document.createElement("button");
+    remove.type = "button";
+    remove.className = "file-remove";
+    remove.textContent = "×";
+    remove.setAttribute("aria-label", "Remove " + file.name);
+    remove.addEventListener("click", function () {
+      pickedFiles.splice(idx, 1);
+      renderPickedFiles();
+    });
+    if (file.type.indexOf("image/") === 0) {
+      const img = document.createElement("img");
+      img.className = "file-thumb";
+      img.alt = file.name;
+      const reader = new FileReader();
+      reader.onload = function (e) { img.src = e.target.result; };
+      reader.readAsDataURL(file);
+      item.appendChild(img);
+      item.appendChild(remove);
+    } else {
+      const chip = document.createElement("div");
+      chip.className = "file-chip";
+      chip.textContent = file.name;
+      chip.appendChild(remove);
+      item.appendChild(chip);
+    }
+    qFileList.appendChild(item);
+  });
+}
+qFilesInput.addEventListener("change", function () {
+  const notes = [];
+  let tooMany = false;
+  Array.prototype.forEach.call(qFilesInput.files, function (file) {
+    if (pickedFiles.length >= MAX_FILES) { tooMany = true; return; }
+    if (file.size > MAX_FILE_MB * 1024 * 1024) {
+      notes.push(file.name + " is over 10 MB, it was skipped.");
+      return;
+    }
+    pickedFiles.push(file);
+  });
+  if (tooMany) { notes.unshift("Only 5 files at a time, the first 5 were kept."); }
+  qFileNote(notes.join(" "));
+  renderPickedFiles();
+  qFilesInput.value = "";
+});
+document.getElementById("q-send").addEventListener("click", function (e) {
+  e.preventDefault();
+  const name = document.getElementById("q-name").value.trim();
+  const product = document.getElementById("q-product").value;
+  const qty = document.getElementById("q-qty").value || "1";
+  const design = document.getElementById("q-design").value.trim() || "(no description yet)";
+  let msg = "Hi JakinsCraft! I'd like a quote/place an order:\n"
+    + "• Name: " + (name || "(not given)") + "\n"
+    + "• Product: " + product + "\n"
+    + "• Quantity: " + qty + "\n"
+    + "• Design: " + design;
+  if (pickedFiles.length) {
+    msg += "\n• Design files: " + pickedFiles.map(function (f) { return f.name; }).join(", ");
+  }
+  window.open("https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(msg), "_blank");
+  if (pickedFiles.length) {
+    document.getElementById("q-file-reminder").style.display = "block";
+  }
+});
+document.getElementById("q-send").addEventListener("auxclick", function (e) { e.preventDefault(); });
+</script>
+<script>
+(function(){var els=document.querySelectorAll('section .wrap > *, .card, .work-tile, .how-card, .bulk-card');
+els.forEach(function(e){e.classList.add('reveal')});
+if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return}
+var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.08});
+els.forEach(function(e){io.observe(e)});})();
+</script>
+</body>
+</html>
