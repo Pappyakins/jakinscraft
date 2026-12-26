@@ -1,0 +1,255 @@
+"""Approved Dec 26 2026 redesign transform, applied by build.py."""
+import re
+
+def apply(html):
+
+    # --- strip machine names/specs/photos (hard rule) ---
+    html = html.replace('assets/machine-e1.jpg','assets/gallery/tumbler-summer-vibes.jpg')
+    html = html.replace('alt="eufyMake E1 UV printer"','alt="Custom UV-printed tumbler"')
+    html = html.replace('assets/machine-p1s.jpg','assets/crystal/crystal-acrylic-edge-lit.jpg')
+    html = html.replace('alt="Bambu Lab P1S 3D printer"','alt="Custom made piece"')
+    html = html.replace('Printed on our Bambu Lab — ','')
+    html = html.replace('assets/gallery/e1-printing-tumbler.jpg','assets/gallery/tumbler-man-of-faith.jpg')
+    html = html.replace('alt="Tumbler being UV printed on the eufyMake E1"','alt="Custom printed tumbler"')
+    # spec prefixes in captions
+    html = re.sub(r'<span>(?:\d+W [^<·]*· )', '<span>', html)
+    html = re.sub(r'<span>(?:\d+W [^<]*|CO2 / Diode|CO2 · [^<]*|Diode|UV / [^<]*|UV / Fiber / MOPA)</span>', '', html)
+    html = re.sub(r'on our eufyMake E1,? ?', '', html)
+    html = re.sub(r'with the UV laser', 'with precision laser engraving', html)
+    html = re.sub(r'cut and engraved on our [^,.]*, ', 'cut and engraved, ', html)
+    html = html.replace('55W CO2 and 20W diode galvo lasers, ','precision lasers, ')
+    html = html.replace('55W CO2 and 20W diode galvo lasers','precision lasers')
+    html = re.sub(r'eufyMake community \(Katniss_e\)', 'the maker community', html)
+    html = re.sub(r'eufyMake E1\.?', 'our studio.', html)
+    html = re.sub(r'eufyMake E1', 'our studio', html)
+
+    html = re.sub(r' · CO2 / Diode</span>', '</span>', html)
+    html = re.sub(r'<span>CO2 / Diode</span>', '', html)
+    # --- fonts ---
+    html = html.replace(
+     "family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600;700",
+     "family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800")
+    html = html.replace("<title>JakinsCraft — Custom UV-Printed Gear | Toronto</title>",
+     "<title>JakinsCraft — Laser Engraving, UV Printing, 3D Printing | Toronto</title>")
+
+    CSS = r'''
+    :root{--bg:#fbf8f2;--panel:#fff;--panel2:#f4ecdd;--ink:#211631;--text:#2a2138;--muted:#6d6478;
+    --accent:#7e22ce;--accent2:#9333ea;--gold:#c9a227;--line:rgba(126,34,206,.16);
+    --shadow:0 24px 60px -24px rgba(58,22,96,.35);--r:22px}
+    *{margin:0;padding:0;box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{background:var(--bg);color:var(--text);font-family:'Inter',system-ui,sans-serif;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+    h1,h2,h3,.serif{font-family:'Fraunces',Georgia,serif;font-weight:600;letter-spacing:-.01em}
+    a{color:inherit}
+    img{max-width:100%}
+    .wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+    section{padding:96px 0}
+    section[id],.card[id]{scroll-margin-top:96px}
+    section:nth-of-type(even){background:linear-gradient(180deg,#fff,#fbf8f2)}
+    .eyebrow{color:var(--accent);text-transform:uppercase;letter-spacing:.28em;font-size:.72rem;font-weight:800;margin-bottom:14px;display:flex;align-items:center;gap:12px}
+    .eyebrow::before{content:"";width:34px;height:2px;background:var(--gold)}
+    h2.sec{font-size:clamp(2rem,4.6vw,3.1rem);line-height:1.08;margin-bottom:14px;color:var(--ink)}
+    .sub{color:var(--muted);max-width:660px;margin-bottom:40px;font-size:1.05rem}
+    .accent-rule{display:none!important}
+    /* nav */
+    nav{position:sticky;top:0;z-index:60;background:rgba(251,248,242,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    .nav-in{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:12px 24px;max-width:1180px;margin:0 auto}
+    .brand{display:flex;align-items:center;gap:11px;text-decoration:none;font-weight:700;flex:none}
+    .brand img{width:42px;height:42px;border-radius:12px;box-shadow:0 6px 18px rgba(126,34,206,.25)}
+    .brand span{font-family:'Fraunces',serif;font-size:1.35rem}
+    .brand span em{color:var(--accent);font-style:normal}
+    .nav-links{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;padding:4px 2px}
+    .nav-links::-webkit-scrollbar{display:none}
+    .nav-links a{text-decoration:none;color:var(--muted);white-space:nowrap;padding:8px 13px;border-radius:999px;font-size:.88rem;font-weight:600;transition:.2s}
+    .nav-links a:hover{color:#fff;background:var(--accent)}
+    .nav-cta{flex:none;background:var(--ink);color:#fff!important}
+    .nav-cta:hover{background:var(--accent)}
+    /* hero */
+    .hero{position:relative;padding:84px 0 0;overflow:hidden;background:
+     radial-gradient(900px 480px at 85% -10%,rgba(147,51,234,.20),transparent 60%),
+     radial-gradient(700px 420px at -10% 30%,rgba(201,162,39,.16),transparent 60%),var(--bg)}
+    .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+    .hero .kicker{display:inline-flex;gap:8px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 15px;font-size:.8rem;font-weight:700;color:var(--accent);box-shadow:0 8px 24px rgba(58,22,96,.08)}
+    .hero h1{font-size:clamp(2.9rem,6.4vw,4.9rem);line-height:1.02;color:var(--ink);margin:22px 0 20px}
+    .hero h1 em{font-style:italic;color:var(--accent)}
+    .hero h1 .gold{color:var(--gold)}
+    .tag{color:var(--muted);font-size:1.14rem;max-width:540px;margin-bottom:34px}
+    .cta-row{display:flex;gap:14px;flex-wrap:wrap}
+    .btn{display:inline-block;padding:16px 32px;border-radius:999px;font-weight:700;text-decoration:none;font-size:1rem;transition:.22s;border:1px solid transparent}
+    .btn:hover{transform:translateY(-2px)}
+    .btn-accent{background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;box-shadow:0 16px 36px -12px rgba(126,34,206,.65)}
+    .btn-ghost{border-color:rgba(33,22,49,.22);color:var(--ink);background:rgba(255,255,255,.6)}
+    .btn-ghost:hover{border-color:var(--accent);color:var(--accent)}
+    .badges{display:flex;gap:9px;flex-wrap:wrap;margin-top:34px}
+    .badge{font-size:.8rem;font-weight:600;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:7px 14px;background:rgba(255,255,255,.75)}
+    .hero-art{position:relative;min-height:520px}
+    .hero-art img{position:absolute;object-fit:cover;border-radius:26px;box-shadow:var(--shadow);border:6px solid #fff}
+    .hero-art .a1{width:62%;height:74%;right:0;top:0;z-index:2}
+    .hero-art .a2{width:48%;height:52%;left:0;bottom:6%;z-index:3}
+    .hero-art .a3{width:40%;height:38%;right:6%;bottom:0;z-index:4}
+    .hero-logo{position:absolute;left:2%;top:2%;width:170px;z-index:5;background:rgba(255,255,255,.92);border-radius:20px;padding:12px;box-shadow:var(--shadow)}
+    .hero-logo img{position:static;width:100%;height:auto;border:0;box-shadow:none;border-radius:0}
+    .marquee{margin-top:76px;background:var(--ink);color:#f3ead9;overflow:hidden;padding:16px 0;transform:rotate(-.4deg) scale(1.02)}
+    .marquee-track{display:flex;gap:48px;white-space:nowrap;font-family:'Fraunces',serif;font-size:1.05rem;letter-spacing:.06em;animation:scroll 30s linear infinite;width:max-content}
+    .marquee b{color:var(--gold);font-weight:600}
+    @keyframes scroll{to{transform:translateX(-50%)}}
+    @media(prefers-reduced-motion:reduce){.marquee-track{animation:none}}
+    /* how */
+    .how{padding:84px 0 8px}
+    .how-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+    .how-card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:30px;transition:.25s}
+    .how-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+    .how-num{font-family:'Fraunces',serif;font-size:2.4rem;color:var(--gold);line-height:1}
+    .how-card h3{font-size:1.3rem;margin:12px 0 8px;color:var(--ink)}
+    .how-card p{color:var(--muted);font-size:.96rem}
+    /* cards */
+    .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}
+    .card{background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;transition:.28s cubic-bezier(.2,.7,.2,1)}
+    .card:hover{transform:translateY(-7px);box-shadow:var(--shadow);border-color:rgba(126,34,206,.4)}
+    .card .machine-photo{width:100%;height:230px;object-fit:cover;display:block;transition:transform .5s ease}
+    .card:hover .machine-photo{transform:scale(1.04)}
+    .card>*:not(img){margin-left:26px;margin-right:26px}
+    .card h3{font-size:1.5rem;margin-top:22px;margin-bottom:9px;color:var(--ink)}
+    .card h3 em{color:var(--accent);font-style:italic}
+    .card p{color:var(--muted);font-size:.96rem;flex:1;margin-bottom:18px}
+    .price{font-weight:800;color:var(--ink);font-size:1.12rem;margin-bottom:18px}
+    .price small{display:block;color:var(--muted);font-weight:500;font-size:.85rem;margin-top:3px}
+    .btn-wa{display:block;text-align:center;background:#177a44;color:#fff;padding:14px;border-radius:14px;font-weight:700;text-decoration:none;font-size:.96rem;margin-bottom:26px;transition:.2s}
+    .btn-wa:hover{background:#0f6134;transform:translateY(-1px)}
+    /* work tiles */
+    .work-group{font-size:1.55rem;margin:48px 0 6px;color:var(--ink)}
+    .work-note{color:var(--muted);margin-bottom:22px}
+    .work-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(235px,1fr));gap:20px}
+    .work-tile{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;transition:.25s}
+    .work-tile:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+    .work-tile img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;transition:transform .5s}
+    .work-tile:hover img{transform:scale(1.05)}
+    .work-tile.wide{grid-column:1/-1}
+    .work-tile.wide img{aspect-ratio:21/8}
+    .work-cap{padding:15px 17px 17px}
+    .work-cap b{display:block;font-size:.98rem;color:var(--ink);margin-bottom:2px}
+    .work-cap span{color:var(--muted);font-size:.82rem}
+    .work-price{color:var(--accent);font-weight:800;font-size:1.05rem;margin-top:7px}
+    /* quote */
+    #quote{background:radial-gradient(800px 420px at 50% 0,rgba(147,51,234,.22),transparent 65%),var(--ink)}
+    #quote h2.sec,#quote .sub{color:#fff}
+    #quote .sub{color:rgba(255,255,255,.72)}
+    #quote .eyebrow{justify-content:center;color:var(--gold)}
+    #quote .panel{background:#fff;border-radius:28px;padding:38px;max-width:680px;margin:0 auto;box-shadow:0 40px 90px -30px rgba(0,0,0,.6)}
+    .field{margin-bottom:18px}
+    .field label{display:block;font-size:.85rem;font-weight:700;color:var(--ink);margin-bottom:8px}
+    .field input,.field select,.field textarea{width:100%;background:#fbf8f2;border:1px solid var(--line);border-radius:13px;color:var(--text);padding:14px 15px;font-size:1rem;font-family:inherit;transition:.2s}
+    .field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 4px rgba(147,51,234,.15);background:#fff}
+    .field textarea{min-height:110px;resize:vertical}
+    .row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+    .hint{font-size:.85rem;color:var(--muted);margin-top:14px;text-align:center}
+    .file-pick{display:block;text-align:center;background:#fbf8f2;border:1.5px dashed var(--accent);border-radius:13px;color:var(--accent);padding:15px;font-weight:700;cursor:pointer;transition:.2s}
+    .file-pick:hover{background:rgba(147,51,234,.07)}
+    .file-list{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+    .file-list:empty{display:none}
+    .file-item{position:relative;display:flex}
+    .file-thumb{width:64px;height:64px;object-fit:cover;border-radius:10px;border:1px solid var(--line)}
+    .file-chip{display:flex;align-items:center;gap:6px;max-width:220px;background:#fbf8f2;border:1px solid var(--line);border-radius:10px;padding:8px 10px;font-size:.8rem;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+    .file-remove{position:absolute;top:-7px;right:-7px;width:20px;height:20px;border-radius:50%;border:1px solid var(--line);background:#fff;cursor:pointer;padding:0}
+    .file-chip .file-remove{position:static;flex:none}
+    .file-note{font-size:.83rem;color:var(--muted);margin:8px 0 0}
+    .file-error{color:#c2570b}
+    #q-file-reminder{display:none;color:var(--accent);font-weight:700}
+    /* bulk + gallery */
+    .bulk-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;margin-bottom:36px}
+    .bulk-card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:30px;transition:.25s}
+    .bulk-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+    .bulk-card h3{font-size:1.3rem;margin-bottom:9px;color:var(--ink)}
+    .bulk-card p{color:var(--muted)}
+    .center{text-align:center}
+    .gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:16px}
+    .tile{aspect-ratio:1;border-radius:18px;overflow:hidden;border:1px solid var(--line)}
+    .tile img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .55s ease}
+    .tile:hover img{transform:scale(1.07)}
+    /* footer */
+    footer{background:var(--ink);color:rgba(255,255,255,.72);padding:64px 0 44px;text-align:center}
+    footer .fbrand{font-family:'Fraunces',serif;font-size:2rem;color:#fff;margin-bottom:8px}
+    footer .fbrand em{color:var(--gold);font-style:italic}
+    footer .powered{margin-top:14px;font-size:.88rem}
+    footer .powered b{color:var(--gold)}
+    .foot-links{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:24px 0 6px}
+    .foot-links a{text-decoration:none;border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:8px 16px;font-size:.88rem;font-weight:600;transition:.2s}
+    .foot-links a:hover{background:var(--accent);border-color:var(--accent);color:#fff}
+    /* reveal */
+    .reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+    .reveal.in{opacity:1;transform:none}
+    @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+    @media(max-width:900px){.hero-grid{grid-template-columns:1fr;gap:44px}.hero-art{min-height:420px}.how-grid{grid-template-columns:1fr}}
+    @media(max-width:640px){section{padding:64px 0}.nav-links a{display:none}.nav-links a.nav-cta{display:inline-block;background:var(--accent)}
+     .hero{padding-top:52px}.hero-art{min-height:360px}.hero-logo{width:128px}
+     .row2{grid-template-columns:1fr}#quote .panel{padding:26px 20px}.work-tile.wide img{aspect-ratio:16/9}}
+    '''
+
+    html = re.sub(r'<style>.*?</style>', '<style>'+CSS+'</style>', html, flags=re.S)
+
+    # nav CTA
+    html = html.replace('<a href="#quote">Get a Quote</a>', '<a class="nav-cta" href="#quote">Get a Quote</a>')
+
+    # hero rebuild
+    hero = '''<header class="hero" id="top">
+      <div class="wrap hero-grid">
+        <div>
+          <span class="kicker">✦ Made to order in Toronto, Canada</span>
+          <h1>Your photo, logo or idea, <em>made into</em> something <span class="gold">unforgettable.</span></h1>
+          <p class="tag">Laser engraving, full-colour UV printing and 3D printing. Custom tumblers, crystal portraits, NFC and QR business pieces, gifts and branded gear, personalised with your photos, names and messages.</p>
+          <div class="cta-row">
+            <a class="btn btn-accent" href="#products">Shop Products</a>
+            <a class="btn btn-ghost" href="#quote">Get a Custom Quote</a>
+          </div>
+          <div class="badges">
+            <span class="badge">Toronto, Canada</span>
+            <span class="badge">Full-colour UV printing</span>
+            <span class="badge">NFC + QR smart products</span>
+            <span class="badge">Laser engraving &amp; cutting</span>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="hero-logo"><img src="assets/logo-full.png?v=1" alt="JakinsCraft logo"></div>
+          <img class="a1" src="assets/gallery/toronto-vintage-tumbler.jpg" alt="">
+          <img class="a2" src="assets/crystal/crystal-portrait-relief.jpg" alt="">
+          <img class="a3" src="assets/fb/nfc-pendant.jpg" alt="">
+        </div>
+      </div>
+      <div class="marquee" aria-hidden="true"><div class="marquee-track">
+        <span>Laser Engraving</span><b>✦</b><span>UV Printing</span><b>✦</b><span>3D Printing</span><b>✦</b><span>Custom Tumblers</span><b>✦</b><span>Crystal Portraits</span><b>✦</b><span>NFC &amp; QR Business Pieces</span><b>✦</b><span>Personalised Gifts</span><b>✦</b>
+        <span>Laser Engraving</span><b>✦</b><span>UV Printing</span><b>✦</b><span>3D Printing</span><b>✦</b><span>Custom Tumblers</span><b>✦</b><span>Crystal Portraits</span><b>✦</b><span>NFC &amp; QR Business Pieces</span><b>✦</b><span>Personalised Gifts</span><b>✦</b>
+      </div></div>
+    </header>
+
+    <section class="how" id="how">
+      <div class="wrap">
+        <div class="eyebrow">How it works</div>
+        <h2 class="sec">From idea to in your hands</h2>
+        <p class="sub">No account, no checkout. Your order opens right in WhatsApp.</p>
+        <div class="how-grid">
+          <div class="how-card"><div class="how-num">01</div><h3>Pick your piece</h3><p>Browse the products below, or bring your own idea. Every price shown is a starting price in Canadian dollars.</p></div>
+          <div class="how-card"><div class="how-num">02</div><h3>Send your design</h3><p>Use the quote form to describe it and attach your photo, logo or artwork files, then send it to us on WhatsApp.</p></div>
+          <div class="how-card"><div class="how-num">03</div><h3>We make it to order</h3><p>Your piece is engraved, printed or built in Toronto, personalised with your photos, names and messages.</p></div>
+        </div>
+      </div>
+    </section>
+    '''
+    html = re.sub(r'<header class="hero" id="top">.*?</header>', hero, html, flags=re.S)
+
+    # footer enrich (keep existing lines)
+    html = html.replace('<div class="powered">Powered by <b>@jakinsCraft</b></div>',
+     '''<div class="foot-links"><a href="#products">Products</a><a href="#laser-work">Laser Work</a><a href="#crystal-3d">3D Crystal</a><a href="#quote">Get a Quote</a><a href="#bulk">Bulk Orders</a><a href="#gallery">Gallery</a></div>
+        <div>Laser Engraving · UV Printing · 3D Printing</div>
+        <div class="powered">Powered by <b>@jakinsCraft</b></div>''')
+
+    # reveal-on-scroll + preview banner
+    html = html.replace('</body>', '''<script>
+    (function(){var els=document.querySelectorAll('section .wrap > *, .card, .work-tile, .how-card, .bulk-card');
+    els.forEach(function(e){e.classList.add('reveal')});
+    if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return}
+    var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.08});
+    els.forEach(function(e){io.observe(e)});})();
+    </script>
+    </body>''')
+
+    return html

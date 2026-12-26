@@ -1030,5 +1030,7 @@ out = (HTML
     '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
     '  <url><loc>https://jakinscraft.ca/</loc></url>\n'
     '</urlset>\n', encoding="utf-8")
+import redesign
+out = redesign.apply(out)
 OUT.write_text(out, encoding="utf-8")
 print(f"wrote {OUT} ({len(out)} bytes)")
