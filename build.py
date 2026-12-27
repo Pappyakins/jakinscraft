@@ -58,7 +58,7 @@ orders = {
     "teacher_tumbler": wa("Hi JakinsCraft! I'd like to order a Custom Teacher Tumbler Wrap. (From $25)"),
     "toronto_tumbler": wa("Hi JakinsCraft! I'd like to order a Custom Toronto Vintage Travel Tumbler. (From $35)"),
     "gta_tumbler": wa("Hi JakinsCraft! I'd like to order a Custom GTA Style Name Tumbler. (From $35)"),
-    "sticker_cooler": wa("Hi JakinsCraft! I'd like to order a Personalised Sticker Cooler Combo. (From $79)"),
+    "sticker_cooler": wa("Hi JakinsCraft! I'd like to order a Personalised Sticker Cooler Combo. (From $89)"),
     "3dprint": wa("Hi JakinsCraft! I'm interested in custom 3D printing. Here's what I need:"),
     "laser": wa("Hi JakinsCraft! I'm interested in laser engraving. Here's what I need:"),
     "crystal": wa("Hi JakinsCraft! I'm interested in a 3D crystal or relief keepsake. Here's what I need:"),
@@ -315,7 +315,7 @@ footer .powered b{color:var(--accent)}
         <img class="machine-photo" src="%%IMG_STICKER_COOLER%%" alt="Personalised lunch cooler combo covered in unique printed stickers, sample design" loading="lazy">
         <h3>Personalised Sticker <em>Cooler Combo</em></h3>
         <p>Your lunch cooler, your story, stickers all around. Thermos Lunch Lugger Combo with 6.6L insulated cooler and 1L stainless bottle, personalised with unique printed stickers on the cooler and bottle. Pick your group, trade and jobsite, city pride, faith, family photo, funny lunch, or sports and hobbies, then add your name and photo. Sample shown, yours is made to order in Toronto.</p>
-        <div class="price">From $79<small>Cooler and bottle included, any name</small></div>
+        <div class="price">From $89<small>Cooler and bottle included, any name</small></div>
         <a class="btn-wa" href="%%WA_STICKER_COOLER%%">Order on WhatsApp</a>
       </div>
     </div>
