@@ -571,7 +571,7 @@ X1_ADDON = [
 ]
 F2_WORK = [
     ("assets/samples/infrared-panel.jpg", "Colour metal tags, tumblers, rings, knives, pendants", "5W IR · Metals and plastics", "From $10", True),
-    ("assets/samples/diode-panel.jpg", "Slate, denim, wood, glass, leather, paper, acrylic", "15W Diode · Everyday materials", "From $12", True),
+    ("assets/samples/everyday-materials-panel.jpg", "Slate, denim, wood, glass, leather, paper, acrylic", "15W Diode · Everyday materials", "From $12", True),
 ]
 
 def _work_tiles(items):
