@@ -41,6 +41,7 @@ IMG_TEACHER_TUMBLER = "assets/gallery/teacher-tumbler-wrap.jpg"  # Teacher tumbl
 IMG_TORONTO_TUMBLER = "assets/gallery/toronto-vintage-tumbler.jpg"  # Toronto vintage collage 40 oz tumbler -> product card
 IMG_GTA_TUMBLER = "assets/gallery/gta-style-name-tumbler.jpg"  # GTA style collage name tumbler -> product card
 IMG_STICKER_COOLER = "assets/gallery/personalised-sticker-cooler.jpg"  # Personalised sticker cooler sample -> product card
+IMG_COOLER_CHOICE = "assets/gallery/cooler-sticker-choice.jpg"  # Trade & Canadian and Faith sticker sheets -> cooler card second image
 
 import pathlib, urllib.parse
 
@@ -315,6 +316,7 @@ footer .powered b{color:var(--accent)}
         <img class="machine-photo" src="%%IMG_STICKER_COOLER%%" alt="Personalised lunch cooler combo covered in unique printed stickers, sample design" loading="lazy">
         <h3>Personalised Sticker <em>Cooler Combo</em></h3>
         <p>Your lunch cooler, your story, stickers all around. Thermos Lunch Lugger Combo with 6.6L insulated cooler and 1L stainless bottle, personalised with unique printed stickers on the cooler and bottle. Pick your group, trade and jobsite, city pride, faith, family photo, funny lunch, or sports and hobbies, then add your name and photo. Sample shown, yours is made to order in Toronto.</p>
+        <img src="%%IMG_COOLER_CHOICE%%" alt="Pick your sticker style, Trade and Canadian sheet and Faith sheet, mix and match" loading="lazy" style="display:block;width:calc(100% - 52px);height:auto;margin:0 26px 18px;border-radius:14px;border:1px solid var(--line)">
         <div class="price">From $89<small>Cooler and bottle included, any name</small></div>
         <a class="btn-wa" href="%%WA_STICKER_COOLER%%">Order on WhatsApp</a>
       </div>
@@ -1004,6 +1006,7 @@ out = (HTML
        .replace("%%IMG_TORONTO_TUMBLER%%", IMG_TORONTO_TUMBLER)
        .replace("%%IMG_GTA_TUMBLER%%", IMG_GTA_TUMBLER)
        .replace("%%IMG_STICKER_COOLER%%", IMG_STICKER_COOLER)
+       .replace("%%IMG_COOLER_CHOICE%%", IMG_COOLER_CHOICE)
        .replace("%%WA_NFC_QR_KEYCHAIN%%", orders["nfc_qr_keychain"])
        .replace("%%WA_TEACHER_TUMBLER%%", orders["teacher_tumbler"])
        .replace("%%WA_TORONTO_TUMBLER%%", orders["toronto_tumbler"])
