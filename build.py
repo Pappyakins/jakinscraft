@@ -212,7 +212,7 @@ footer .powered b{color:var(--accent)}
   <div class="nav-in">
     <a class="brand" href="#top"><img src="%%LOGO_PATH%%" alt="JakinsCraft logo"><span>Jakins<em>Craft</em></span></a>
     <div class="nav-links">
-      <a href="#products">Products</a><a href="#laser-work">Laser Work</a><a href="#crystal-3d">3D Crystal &amp; Relief</a><a href="#zodiac">Zodiac Birthday Gifts</a><a href="#music-frames">Music Frames</a><a href="#word-tiles">Word Tiles</a><a href="#baby-blocks">Baby Photo Blocks</a><a href="#gift-card">Gift Card Boxes</a><a href="#christmas-nails">Christmas Nails</a><a href="#christmas-wine-holders">Wine Bottle Holders</a><a href="#quote">Get a Quote</a><a href="#bulk">Bulk Orders</a><a href="#gallery">Gallery</a>
+      <div class="nav-drop"><button type="button">Products ▾</button><div class="drop-menu"><a href="#products">All Products</a><a href="#laser-work">Laser Work</a><a href="#crystal-3d">3D Crystal &amp; Relief</a><a href="#zodiac">Zodiac Birthday Gifts</a><a href="#music-frames">Music Frames</a><a href="#word-tiles">Word Tiles</a><a href="#baby-blocks">Baby Photo Blocks</a><a href="#gift-card">Gift Card Boxes</a><a href="#christmas-nails">Christmas Nails</a><a href="#christmas-wine-holders">Wine Bottle Holders</a></div></div><a href="#gallery">Gallery</a><a href="#bulk">Bulk Orders</a><a href="#quote">Get a Quote</a>
     </div>
   </div>
 </nav>
