@@ -59,14 +59,14 @@ def apply(html):
     .brand span{font-family:'Fraunces',serif;font-size:1.35rem}
     .brand span em{color:var(--accent);font-style:normal}
     .nav-links{display:flex;align-items:center;gap:4px;padding:4px 2px}
-    .nav-links>a,.nav-drop>button{text-decoration:none;color:var(--muted);white-space:nowrap;padding:8px 13px;border:0;background:none;border-radius:999px;font:600 .9rem inherit;cursor:pointer;transition:.2s}
+    .nav-links>a,.nav-drop>button{text-decoration:none;color:var(--muted);white-space:nowrap;padding:8px 13px;border:0;background:none;border-radius:999px;font-family:inherit;font-size:.95rem;font-weight:600;line-height:1.2;cursor:pointer;transition:.2s}
     .nav-links>a:hover,.nav-drop>button:hover{color:#fff;background:var(--accent)}
     .nav-drop{position:relative}
     .drop-menu{display:none;position:absolute;top:calc(100% + 8px);left:0;min-width:230px;padding:8px;background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:0 18px 45px rgba(58,22,96,.18)}
     .nav-drop:hover .drop-menu,.nav-drop:focus-within .drop-menu{display:block}
     .drop-menu a{display:block;text-decoration:none;color:var(--muted);white-space:nowrap;padding:9px 12px;border-radius:10px;font-size:.9rem;font-weight:600}
     .drop-menu a:hover{color:#fff;background:var(--accent)}
-    .nav-cta{flex:none;background:var(--ink);color:#fff!important}
+    .nav-links>a.nav-cta{flex:none;background:var(--accent);color:#fff!important;font-family:inherit;font-size:.95rem;font-weight:600}
     .nav-cta:hover{background:var(--accent)}
     /* hero */
     .hero{position:relative;padding:84px 0 0;overflow:hidden;background:
