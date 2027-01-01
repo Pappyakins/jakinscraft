@@ -93,7 +93,7 @@ def apply(html):
     .hero-art .a3{width:40%;height:38%;right:6%;bottom:0;z-index:4}
     .hero-logo{position:absolute;left:2%;top:2%;width:170px;z-index:5;background:rgba(255,255,255,.92);border-radius:20px;padding:12px;box-shadow:var(--shadow)}
     .hero-logo img{position:static;width:100%;height:auto;border:0;box-shadow:none;border-radius:0}
-    .marquee{margin-top:76px;background:var(--ink);color:#f3ead9;overflow:hidden;padding:16px 0;transform:rotate(-.4deg) scale(1.02)}
+    .marquee{position:fixed;left:0;right:0;bottom:0;z-index:70;background:var(--ink);color:#f3ead9;overflow:hidden;padding:12px 0}body{padding-bottom:52px}
     .marquee-track{display:flex;gap:48px;white-space:nowrap;font-family:'Fraunces',serif;font-size:1.05rem;letter-spacing:.06em;animation:scroll 30s linear infinite;width:max-content}
     .marquee b{color:var(--gold);font-weight:600}
     @keyframes scroll{to{transform:translateX(-50%)}}
