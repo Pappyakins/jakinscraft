@@ -42,6 +42,7 @@ IMG_TORONTO_TUMBLER = "assets/gallery/toronto-vintage-tumbler.jpg"  # Toronto vi
 IMG_GTA_TUMBLER = "assets/gallery/gta-style-name-tumbler.jpg"  # GTA style collage name tumbler -> product card
 IMG_STICKER_COOLER = "assets/gallery/personalised-sticker-cooler.jpg"  # Personalised sticker cooler sample -> product card
 IMG_COOLER_CHOICE = "assets/gallery/cooler-sticker-choice.jpg"  # Trade & Canadian and Faith sticker sheets -> cooler card second image
+IMG_STAINED_GLASS = "assets/gallery/stained-glass-acrylic.jpg"  # Stained glass acrylic advert -> product card
 
 import pathlib, urllib.parse
 
@@ -60,6 +61,7 @@ orders = {
     "toronto_tumbler": wa("Hi JakinsCraft! I'd like to order a Custom Toronto Vintage Travel Tumbler. (From $35)"),
     "gta_tumbler": wa("Hi JakinsCraft! I'd like to order a Custom GTA Style Name Tumbler. (From $35)"),
     "sticker_cooler": wa("Hi JakinsCraft! I'd like to order a Personalised Sticker Cooler Combo. (From $89)"),
+    "stained_glass": wa("Hi JakinsCraft! I'd like to order Your Photo in Stained Glass, custom acrylic photo 12 x 16 in. (From $65)"),
     "3dprint": wa("Hi JakinsCraft! I'm interested in custom 3D printing. Here's what I need:"),
     "laser": wa("Hi JakinsCraft! I'm interested in laser engraving. Here's what I need:"),
     "crystal": wa("Hi JakinsCraft! I'm interested in a 3D crystal or relief keepsake. Here's what I need:"),
@@ -242,6 +244,13 @@ footer .powered b{color:var(--accent)}
     <p class="sub">Every piece is printed in full colour with commercial UV printing. Send your logo, pick your product, done.</p>
     <div class="accent-rule" style="margin:0 0 28px"></div>
     <div class="cards">
+      <div class="card" id="stained-glass-acrylic">
+        <img class="machine-photo" src="%%IMG_STAINED_GLASS%%" alt="Your photo in stained glass on a clear acrylic panel" loading="lazy">
+        <h3>Your Photo in <em>Stained Glass</em></h3>
+        <p>Your favourite photo, transformed into stained glass art on clear acrylic. 12 x 16 in, 1/4 in thick panel, mirrored and printed on the back so the front stays glossy and vibrant. Perfect for couples, family, anniversary and birthday gifts, custom made in Toronto.</p>
+        <div class="price">From $65<small>12 x 16 in acrylic panel, your photo included</small></div>
+        <a class="btn-wa" href="%%WA_STAINED_GLASS%%">Order on WhatsApp</a>
+      </div>
       <div class="card" id="nfc-pendant">
         <img class="machine-photo" src="%%IMG_PENDANT%%" alt="Custom NFC business logo pendant" loading="lazy">
         <h3>NFC &amp; QR <em>Business Pendant</em></h3>
@@ -356,6 +365,7 @@ footer .powered b{color:var(--accent)}
         <div class="field">
           <label for="q-product">Product</label>
           <select id="q-product">
+            <option>Your Photo in Stained Glass Acrylic</option>
             <option>NFC &amp; QR Business Pendant</option>
             <option>Ontario Plate NFC Card</option>
             <option>Custom UV Printing</option>
@@ -1012,6 +1022,8 @@ out = (HTML
        .replace("%%WA_TORONTO_TUMBLER%%", orders["toronto_tumbler"])
        .replace("%%WA_GTA_TUMBLER%%", orders["gta_tumbler"])
        .replace("%%WA_STICKER_COOLER%%", orders["sticker_cooler"])
+       .replace("%%IMG_STAINED_GLASS%%", IMG_STAINED_GLASS)
+       .replace("%%WA_STAINED_GLASS%%", orders["stained_glass"])
        .replace("%%WHATSAPP_NUMBER%%", WHATSAPP_NUMBER)
        .replace("%%WA_PENDANT%%", orders["pendant"])
        .replace("%%WA_TUMBLER%%", orders["tumbler"])
