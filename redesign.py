@@ -30,7 +30,7 @@ def apply(html):
      "family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600;700",
      "family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800")
     html = html.replace("<title>JakinsCraft — Custom UV-Printed Gear | Toronto</title>",
-     "<title>JakinsCraft — Laser Engraving, UV Printing, 3D Printing | Toronto</title>")
+     "<title>JakinsCraft Toronto | Stained Glass Photo Acrylic, Custom Tumblers and Gifts</title>")
 
     CSS = r'''
     :root{--bg:#fbf8f2;--panel:#fff;--panel2:#f4ecdd;--ink:#211631;--text:#2a2138;--muted:#6d6478;
